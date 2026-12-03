@@ -1,9 +1,25 @@
 {
-  "date": "2026-12-02",
-  "generated": "2026-12-02T08:38:18.155579Z",
+  "date": "2026-12-03",
+  "generated": "2026-12-03T13:11:46.356140Z",
   "total_posts": 80,
   "by_topic": {
     "Marketing": [
+      {
+        "source": "HubSpot Marketing",
+        "topic": "Marketing",
+        "title": "Conversational ads: What they are and how they work",
+        "url": "https://blog.hubspot.com/marketing/conversational-ads",
+        "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/conversational-ads\" title=\"\"> <img alt=\"conversational ads, An illustration of a hand holding a smartphone displaying multiple message bubbles with orange notification icons and a tex",
+        "published": "Wed, 02 Dec 2026 13:55:02 GMT"
+      },
+      {
+        "source": "HubSpot Marketing",
+        "topic": "Marketing",
+        "title": "How to plan a marketing campaign with AI: Step by step",
+        "url": "https://blog.hubspot.com/marketing/ai-campaign-planning",
+        "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/ai-campaign-planning\" title=\"\"> <img alt=\"A robot, a graph, and two illustrations of marketers represent AI Content Planning\" class=\"hs-featured-image\" src=\"https://blog.hubspot.com/h",
+        "published": "Wed, 02 Dec 2026 13:30:02 GMT"
+      },
       {
         "source": "HubSpot Marketing",
         "topic": "Marketing",
@@ -29,20 +45,12 @@
         "published": "Tue, 24 Nov 2026 19:40:04 GMT"
       },
       {
-        "source": "HubSpot Marketing",
+        "source": "Neil Patel",
         "topic": "Marketing",
-        "title": "AI search volatility: What it means for your traffic",
-        "url": "https://blog.hubspot.com/marketing/ai-search-volatility",
-        "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/ai-search-volatility\" title=\"\"> <img alt=\"AI search volatility: A computer monitor displaying an upward trending orange line graph with a pie chart, illustrating search volatility met",
-        "published": "Fri, 20 Nov 2026 13:30:06 GMT"
-      },
-      {
-        "source": "HubSpot Marketing",
-        "topic": "Marketing",
-        "title": "Claude Cowork skills: How they work and what to build",
-        "url": "https://blog.hubspot.com/marketing/claude-cowork-skills",
-        "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/claude-cowork-skills\" title=\"\"> <img alt=\"Illustration of a white file organizer box with orange folders and documents, with a small icon in the top left showing hands organizing file",
-        "published": "Thu, 19 Nov 2026 13:30:03 GMT"
+        "title": "The Authority Paradox: How Smaller Brands Can Win the Game of GEO",
+        "url": "https://neilpatel.com/blog/smaller-brands-geo/",
+        "summary": "Key Takeaways When it comes to GEO strategy, limited brand recognition is one of the top obstacles smaller brands face. AI recommends brands that get talked about, and brands get talked about when AI recommends them. Smaller brands can break that loop without name recognition or a big budget by owni",
+        "published": "Wed, 02 Dec 2026 20:00:00 +0000"
       },
       {
         "source": "Neil Patel",
@@ -75,14 +83,6 @@
         "url": "https://neilpatel.com/blog/local-seo-checker/",
         "summary": "Key Takeaways You search for your own business from your desk and there it is, number two on the map. Looks great. Meanwhile, someone standing six blocks east types the same words into their phone, and you are nowhere on the list. A customer a mile north sees you at number 14. Same keyword, same [&#",
         "published": "Wed, 18 Nov 2026 20:00:00 +0000"
-      },
-      {
-        "source": "Neil Patel",
-        "topic": "Marketing",
-        "title": "GEO vs SEO vs AEO vs LLMO: What’s The Difference?",
-        "url": "https://neilpatel.com/blog/geo-vs-aeo/",
-        "summary": "Key Takeaways If you’ve been doing SEO for a while, you’ve probably noticed a shift. SEO is no longer the only factor to consider in search visibility.&#160; According to Ahrefs research, Google’s AI Overviews are associated with a 58 percent lower click-through rate for top-ranking pages. AI-powere",
-        "published": "Mon, 16 Nov 2026 20:00:00 +0000"
       }
     ],
     "Design": [
@@ -129,127 +129,151 @@
       {
         "source": "Creative Bloq",
         "topic": "Design",
-        "title": "From Encanto to Hexed, why are Disney's original animations flopping?",
-        "url": "https://www.creativebloq.com/news/from-encanto-to-hexed-the-disney-curse-demands-an-existential-rethink",
-        "summary": "Fans are dissecting the curse of the fifth flop in a row.",
-        "published": "Wed, 02 Dec 2026 08:00:00 +0000"
+        "title": "Everyone's saying the same thing about Spotify Wrapped's Audio Twin feature",
+        "url": "https://www.creativebloq.com/news/everyones-saying-the-same-thing-about-spotify-wrappeds-audio-twin-feature",
+        "summary": "Why would you do this to us, Spotify?",
+        "published": "Thu, 03 Dec 2026 12:08:43 +0000"
       },
       {
         "source": "Creative Bloq",
         "topic": "Design",
-        "title": "'Slopaganda': Oxford's word of the year puts a name on 2026's shocking AI advertising trend",
-        "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
-        "summary": "And I can predict the word of 2027 already.",
-        "published": "Wed, 02 Dec 2026 07:00:00 +0000"
+        "title": "UV mapping explained: how to make 2D images work with 3D models",
+        "url": "https://www.creativebloq.com/how-to/uv-mapping-explained-how-to-make-2d-images-work-with-3d-models",
+        "summary": "Can UV maps help your 3D model?",
+        "published": "Thu, 03 Dec 2026 11:00:00 +0000"
       },
       {
         "source": "Creative Bloq",
         "topic": "Design",
-        "title": "I've been told I sit weirdly in chairs so naturally I'm intrigued by these cross-legged chair deals",
-        "url": "https://www.creativebloq.com/deals/ive-been-told-i-sit-weirdly-in-chairs-so-naturally-im-intrigued-by-these-cross-legged-chair-deals",
-        "summary": "You can still save 15% on these HOMRELEXA \"ADHD\" chairs.",
-        "published": "Tue, 01 Dec 2026 18:07:59 +0000"
+        "title": "Patreon trashes delivery drones for ingenious holiday campaign",
+        "url": "https://www.creativebloq.com/news/patreons-ingenious-holiday-campaign-revalues-the-worst-gift",
+        "summary": "(But is it a little too confusing?)",
+        "published": "Thu, 03 Dec 2026 10:00:00 +0000"
       },
       {
         "source": "Creative Bloq",
         "topic": "Design",
-        "title": "How Vietnamese history inspired this dragon attack scene made in Photoshop",
-        "url": "https://www.creativebloq.com/how-to/how-vietnamese-history-inspired-this-dragon-attack-scene-made-in-photoshop",
-        "summary": "\"A solid foundation built on good references is essential for high-quality artwork,\" says artist Nien Minh.",
-        "published": "Tue, 01 Dec 2026 16:25:31 +0000"
+        "title": "Royal Mail pays homage to 70s logo in cheeky festive campaign",
+        "url": "https://www.creativebloq.com/news/royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign",
+        "summary": "Uncommon Creative Studio delivers a playful take on the 500-year-old brand.",
+        "published": "Thu, 03 Dec 2026 09:00:00 +0000"
       },
       {
         "source": "Creative Bloq",
         "topic": "Design",
-        "title": "This super helpful 3D Printing tool is  still 20% off",
-        "url": "https://www.creativebloq.com/advice/this-super-helpful-3d-printing-tool-is-still-20-percent-off",
-        "summary": "The HOZO NeoSander changed how I clean up my prints, thanks to its precise grit and controlled sanding heads.",
-        "published": "Tue, 01 Dec 2026 15:30:00 +0000"
+        "title": "This free anti-AI font was designed to fool the bots",
+        "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+        "summary": "Sans AI looks like Courier but becomes nonsense when it’s scraped.",
+        "published": "Thu, 03 Dec 2026 08:00:00 +0000"
       }
     ],
     "Tech": [
       {
         "source": "TechCrunch",
         "topic": "Tech",
-        "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-        "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-        "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
-        "published": "Wed, 02 Dec 2026 07:00:00 +0000"
+        "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+        "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+        "summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+        "published": "Thu, 03 Dec 2026 13:00:00 +0000"
       },
       {
         "source": "TechCrunch",
         "topic": "Tech",
-        "title": "The unfolding Jensen Huang scandal: a timeline",
-        "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-        "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-        "published": "Tue, 01 Dec 2026 23:45:58 +0000"
+        "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+        "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+        "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+        "published": "Thu, 03 Dec 2026 11:00:00 +0000"
       },
       {
         "source": "TechCrunch",
         "topic": "Tech",
-        "title": "You can now use Claude by talking to your Apple Watch",
-        "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-        "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-        "published": "Tue, 01 Dec 2026 23:25:16 +0000"
+        "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+        "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+        "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+        "published": "Thu, 03 Dec 2026 05:00:00 +0000"
       },
       {
         "source": "TechCrunch",
         "topic": "Tech",
-        "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-        "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-        "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-        "published": "Tue, 01 Dec 2026 23:00:00 +0000"
+        "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+        "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+        "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+        "published": "Thu, 03 Dec 2026 02:10:36 +0000"
       },
       {
         "source": "TechCrunch",
         "topic": "Tech",
-        "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-        "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-        "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
-        "published": "Tue, 01 Dec 2026 21:34:28 +0000"
+        "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+        "published": "Thu, 03 Dec 2026 01:44:59 +0000"
       },
       {
         "source": "The Verge",
         "topic": "Tech",
-        "title": "Congress passed a giant infrastructure bill",
-        "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-        "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data c",
-        "published": "2026-12-01T17:59:01-05:00"
+        "title": "2026 showed that Windows cannot be Xbox",
+        "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+        "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept dropping hints that t",
+        "published": "2026-12-03T07:00:00-05:00"
       },
       {
         "source": "The Verge",
         "topic": "Tech",
-        "title": "Jensen Huang’s congressional gauntlet is just getting started",
-        "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-        "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export contro",
-        "published": "2026-12-01T17:53:54-05:00"
+        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, C",
+        "published": "2026-12-03T05:28:30-05:00"
       },
       {
         "source": "The Verge",
         "topic": "Tech",
-        "title": "Itch.io announces indie game festival after Steam cancellation",
-        "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-        "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a w",
-        "published": "2026-12-01T17:30:58-05:00"
+        "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+        "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+        "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang'",
+        "published": "2026-12-02T21:27:25-05:00"
       },
       {
         "source": "The Verge",
         "topic": "Tech",
-        "title": "Google will allow you to opt out of AI training without losing your search history",
-        "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-        "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" o",
-        "published": "2026-12-01T17:15:33-05:00"
+        "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+        "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+        "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gami",
+        "published": "2026-12-02T18:27:44-05:00"
       },
       {
         "source": "The Verge",
         "topic": "Tech",
-        "title": "Best Buy is selling physical movies in stores again",
-        "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-        "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CE",
-        "published": "2026-12-01T16:33:49-05:00"
+        "title": "The iPhone Duo might have more hinge issues",
+        "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+        "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run ",
+        "published": "2026-12-02T18:04:30-05:00"
       }
     ],
     "Lego": [
+      {
+        "source": "The Brick Fan",
+        "topic": "Lego",
+        "title": "LEGO Technic 2027 Ferrari F80 Car (42248) Officially Announced",
+        "url": "https://www.thebrickfan.com/lego-technic-2027-ferrari-f80-car-42248-officially-announced/",
+        "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fferrari-f80-car-42248\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Technic-Ferrari-F80-Car-42248.jpg\" width=\"600",
+        "published": "Thu, 03 Dec 2026 00:30:43 +0000"
+      },
+      {
+        "source": "The Brick Fan",
+        "topic": "Lego",
+        "title": "LEGO SMART Play All-in-One Activator (with SMART Brick) (72118) Officially Announced",
+        "url": "https://www.thebrickfan.com/lego-smart-play-all-in-one-activator-with-smart-brick-72118-officially-announced/",
+        "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fall-in-one-activator-72118\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-SMART-Play-All-in-One-Activator-with-SMA",
+        "published": "Wed, 02 Dec 2026 15:14:38 +0000"
+      },
+      {
+        "source": "The Brick Fan",
+        "topic": "Lego",
+        "title": "LEGO Botanicals Mini Poinsettias (40903) GWP Now Available on LEGO Shop",
+        "url": "https://www.thebrickfan.com/lego-botanicals-mini-poinsettias-40903-gwp-now-available-on-lego-shop/",
+        "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3A%2F%2Fwww.lego.com%2Fen-us\" target=\"new\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/11/LEGO-Botanicals-Mini-Poinsettias-40903.jpg\" width=\"600/\" /></a></center></p>\n<p>The <a ",
+        "published": "Wed, 02 Dec 2026 14:57:32 +0000"
+      },
       {
         "source": "The Brick Fan",
         "topic": "Lego",
@@ -267,68 +291,60 @@
         "published": "Wed, 02 Dec 2026 04:41:03 +0000"
       },
       {
-        "source": "The Brick Fan",
+        "source": "Brickset",
         "topic": "Lego",
-        "title": "LEGO Speed Champions Lamborghini Fenomeno Super Sports Car (77280) Officially Announced",
-        "url": "https://www.thebrickfan.com/lego-speed-champions-lamborghini-fenomeno-super-sports-car-77280-officially-announced/",
-        "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2flamborghini-fenomeno-77280\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Speed-Champions-Lamborghini-Fenomeno-772",
-        "published": "Wed, 02 Dec 2026 04:36:05 +0000"
-      },
-      {
-        "source": "The Brick Fan",
-        "topic": "Lego",
-        "title": "LEGO Technic 2027 Ferrari F80 Car (42248) Officially Announced",
-        "url": "https://www.thebrickfan.com/lego-technic-2027-ferrari-f80-car-42248-officially-announced/",
-        "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fferrari-f80-car-42248\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Technic-Ferrari-F80-Car-42248.jpg\" width=\"600",
-        "published": "Wed, 02 Dec 2026 04:29:43 +0000"
-      },
-      {
-        "source": "The Brick Fan",
-        "topic": "Lego",
-        "title": "LEGO City 2027 Sets Officially Announced",
-        "url": "https://www.thebrickfan.com/lego-city-2027-sets-officially-announced/",
-        "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fmodular-police-station-with-police-car-60535\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-City-Modular-Police-St",
-        "published": "Wed, 02 Dec 2026 04:20:13 +0000"
+        "title": "City Advent Calendar  - Day 3",
+        "url": "https://brickset.com/article/136211",
+        "summary": "<img alt=\"City Advent Calendar  - Day 3\" src=\"https://images.brickset.com/news/thumbs/large/city3.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>I have been quite satisfied with the start to this year's City Advent Calendar and I am hoping to find another minifigure-scale toy next, perhaps si",
+        "published": "Thu, 03 Dec 2026 13:00:00 GMT"
       },
       {
         "source": "Brickset",
         "topic": "Lego",
-        "title": "2027 LEGO The Lord of the Rings BrickHeadz unveiled, including the Witch-king!",
-        "url": "https://brickset.com/article/136774",
-        "summary": "<img alt=\"2027 LEGO The Lord of the Rings BrickHeadz unveiled, including the Witch-king!\" src=\"https://images.brickset.com/news/thumbs/large/136774_40995_WEB_PRI_NOBG_PTzhMe0TTsln.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>BrickHeadz is celebrating its tenth anniversary next year, so we c",
-        "published": "Wed, 02 Dec 2026 05:30:00 GMT"
+        "title": "Friends Advent Calendar  - Day 3",
+        "url": "https://brickset.com/article/136187",
+        "summary": "<img alt=\"Friends Advent Calendar  - Day 3\" src=\"https://images.brickset.com/news/thumbs/large/Friends3.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Yesterday set the scene for a snowy walk for Aliya and the Friends.  Not much of a theme yet, but I'm sure one will develop over the coming da",
+        "published": "Thu, 03 Dec 2026 12:00:00 GMT"
       },
       {
         "source": "Brickset",
         "topic": "Lego",
-        "title": "LEGO Botanicals 11518 Lovely Plants official images!",
-        "url": "https://brickset.com/article/136773",
-        "summary": "<img alt=\"LEGO Botanicals 11518 Lovely Plants official images!\" src=\"https://images.brickset.com/news/thumbs/large/136773_11518_Prod_DFLqiwBsEyHZ.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>The Botanicals <a href=\"https://brickset.com/sets/theme-Botanicals/subtheme-Happy-Plants\">Happy Plan",
-        "published": "Wed, 02 Dec 2026 05:00:00 GMT"
+        "title": "Disney Advent Calendar  - Day 3",
+        "url": "https://brickset.com/article/136163",
+        "summary": "<img alt=\"Disney Advent Calendar  - Day 3\" src=\"https://images.brickset.com/news/thumbs/large/Disney3.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>The first two days of the calendar have been Cinderella, and something from the Cinderella movies, so I expect now that the first few days of th",
+        "published": "Thu, 03 Dec 2026 11:00:00 GMT"
       },
       {
         "source": "Brickset",
         "topic": "Lego",
-        "title": "More 2027 LEGO Friends sets revealed!",
-        "url": "https://brickset.com/article/136757",
-        "summary": "<img alt=\"More 2027 LEGO Friends sets revealed!\" src=\"https://images.brickset.com/news/thumbs/large/136757_42728_Prod_J5Vsp3lKU11d.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Three 2027 Friends sets were <a href=\"https://brickset.com/article/135733\">unveiled</a> in October, and three more ",
-        "published": "Wed, 02 Dec 2026 04:30:00 GMT"
+        "title": "Which is the best modular building? The final",
+        "url": "https://brickset.com/article/136825",
+        "summary": "<img alt=\"Which is the best modular building? The final\" src=\"https://images.brickset.com/news/thumbs/large/136825_combined-image.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Over the last month or so we've been conducting a knockout competition to determine which modular building is your f",
+        "published": "Thu, 03 Dec 2026 09:30:00 GMT"
       },
       {
         "source": "Brickset",
         "topic": "Lego",
-        "title": "2027 LEGO Creator official images!",
-        "url": "https://brickset.com/article/136755",
-        "summary": "<img alt=\"2027 LEGO Creator official images!\" src=\"https://images.brickset.com/news/thumbs/large/136755_31397_Prod_kW8E65HrelOI.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>There have been over 600 Creator sets released since the theme began in 2001, but never one quite like 31397 Kawaii St",
-        "published": "Wed, 02 Dec 2026 04:00:00 GMT"
+        "title": "Random set of the day: Detective's Office",
+        "url": "https://brickset.com/article/136820",
+        "summary": "<img alt=\"Random set of the day: Detective's Office\" src=\"https://images.brickset.com/sets/small/10246-1.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Today's random set is <a href=\"https://brickset.com/sets/10246-1\">10246</a> Detective's Office, released during 2015. It's one of <a href=\"ht",
+        "published": "Thu, 03 Dec 2026 03:01:02 GMT"
       },
       {
-        "source": "Brickset",
+        "source": "Brothers Brick",
         "topic": "Lego",
-        "title": "LEGO SMART Play All-in-One Activator announced!",
-        "url": "https://brickset.com/article/136763",
-        "summary": "<img alt=\"LEGO SMART Play All-in-One Activator announced!\" src=\"https://images.brickset.com/news/thumbs/large/136763_72118_Box1_v29_TB4tRUlLri1H.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>LEGO SMART Play has been heavily criticized since its launch in March, with one of the main issues be",
-        "published": "Wed, 02 Dec 2026 03:30:00 GMT"
+        "title": "TBB Advent Calendar 2026 rundown with Brickbot_Studio – Day 2",
+        "url": "https://www.brothers-brick.com/2026/12/02/tbb-advent-calendar-2026-rundown-with-brickbot_studio-day-2/",
+        "summary": "<p>Hey folks, Brickbot_Studio back again, and it&#8217;s that time of year! Trees are being decorated, wine is being mulled, and we&#8217;re continuing our daily reviews of the 2026 LEGO Advent Calendars, with five calendars to crack open and 24 days of surprises to explore. As in previous years, we",
+        "published": "Wed, 02 Dec 2026 14:00:58 +0000"
+      },
+      {
+        "source": "Brothers Brick",
+        "topic": "Lego",
+        "title": "2027 sets revealed, including Dune Sandworm, F1 cars, and new Cutelings theme [News]",
+        "url": "https://www.brothers-brick.com/2026/12/01/2027-sets-revealed-including-dune-sandworm-f1-cars-and-new-cutelings-theme-news/",
+        "summary": "<p>While most of us are pondering what LEGO set might make a good Christmas present, LEGO themselves are already looking ahead to 2027. Today has seen a host of new sets unveiled, the most eye-catching of which is the imposing 11392 Dune: Shai-Hulud &#8211; Sandworm of Arrakis (phew, that&#8217;s a ",
+        "published": "Tue, 01 Dec 2026 22:00:35 +0000"
       },
       {
         "source": "Brothers Brick",
@@ -353,25 +369,33 @@
         "url": "https://www.brothers-brick.com/2026/11/30/pirates-beware-the-empire-grows-ever-bigger/",
         "summary": "<p>Over the last few years since LEGO released the 40649 Up-Scaled LEGO Minifigure set in 2023, we&#8217;ve enjoyed seeing many iconic minifigures get the enbiggening treatment by both fans and LEGO itself. But this enlarged Imperial Guard caught my eye because he&#8217;s accompanied by firepower, i",
         "published": "Mon, 30 Nov 2026 14:00:41 +0000"
-      },
-      {
-        "source": "Brothers Brick",
-        "topic": "Lego",
-        "title": "LEGO Star Wars 75467 A New Hope Movie Poster: may the wedge plates be with you [Review]",
-        "url": "https://www.brothers-brick.com/2026/11/29/lego-star-wars-75467-a-new-hope-movie-poster-may-the-wedge-plates-be-with-you-review/",
-        "summary": "<p>A 50th birthday is always worth finding a special way to celebrate. LEGO is pulling out all the stops to mark five decades since the original Star Wars released, with a range of playsets that include minifigures based on the film&#8217;s concept art. But the older LEGO Star Wars fan is catered fo",
-        "published": "Sun, 29 Nov 2026 18:00:28 +0000"
-      },
-      {
-        "source": "Brothers Brick",
-        "topic": "Lego",
-        "title": "We’ll risk this wasp’s sting for a look at its beautiful flower",
-        "url": "https://www.brothers-brick.com/2026/11/27/well-risk-this-wasps-sting-for-a-look-at-its-beautiful-flower/",
-        "summary": "<p>A wise man once wrote: to make a great LEGO build, you don&#8217;t necessarily need many parts; you just need many of one part. I&#8217;m pretty sure I read that on this website, actually, wisdom notwithstanding. Anyway, the reason I mention it is because of this wasp that j6Crash (AKA Crash or B",
-        "published": "Fri, 27 Nov 2026 16:00:12 +0000"
       }
     ],
     "Innovation": [
+      {
+        "source": "MIT Technology Review",
+        "topic": "Innovation",
+        "title": "How renewables can work together for cheaper power",
+        "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+        "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc",
+        "published": "Wed, 02 Dec 2026 17:01:00 +0000"
+      },
+      {
+        "source": "MIT Technology Review",
+        "topic": "Innovation",
+        "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+        "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+        "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to Ch",
+        "published": "Wed, 02 Dec 2026 13:10:00 +0000"
+      },
+      {
+        "source": "MIT Technology Review",
+        "topic": "Innovation",
+        "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+        "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+        "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki",
+        "published": "Wed, 02 Dec 2026 10:00:00 +0000"
+      },
       {
         "source": "MIT Technology Review",
         "topic": "Innovation",
@@ -389,276 +413,268 @@
         "published": "Tue, 01 Dec 2026 13:10:00 +0000"
       },
       {
-        "source": "MIT Technology Review",
+        "source": "Fast Company",
         "topic": "Innovation",
-        "title": "Securing the enterprise with AI detection and response",
-        "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-        "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
-        "published": "Tue, 01 Dec 2026 13:00:00 +0000"
-      },
-      {
-        "source": "MIT Technology Review",
-        "topic": "Innovation",
-        "title": "Raising the stakes for enterprise networks with AI modernization",
-        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-        "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
-        "published": "Tue, 01 Dec 2026 12:00:00 +0000"
-      },
-      {
-        "source": "MIT Technology Review",
-        "topic": "Innovation",
-        "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-        "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-        "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
-        "published": "Tue, 01 Dec 2026 10:25:16 +0000"
+        "title": "The data center backlash: Was Trump wrong to support a blanket approval of data centers?",
+        "url": "https://www.fastcompany.com/91643385/the-data-center-backlash-was-trump-wrong-to-support-a-blanket-approval-of-data-centers-ai-technology-data-centers",
+        "summary": "<p class=\"wp-block-paragraph\">Whichever side of the data center debate you&#8217;re on, it’s undeniable that the backlash against them has become a political battleground. Results of the midterm elections show that voters <a href=\"https://www.cnbc.com/2026/11/04/data-center-ballot-measures-2026-midt",
+        "published": "2026-12-03T11:01:00"
       },
       {
         "source": "Fast Company",
         "topic": "Innovation",
-        "title": "Warren Buffett, billionaire philanthropist and Berkshire Hathaway’s ‘Oracle of Omaha,’ dies at 96",
-        "url": "https://www.fastcompany.com/91651320/warren-buffett-dies-at-96-berkshire-hathaway-oracle-of-omaha-remembered",
-        "summary": "<p class=\"wp-block-paragraph\"><a href=\"https://apnews.com/hub/warren-buffett\">Warren Buffett</a>, the low-key billionaire behind Berkshire Hathaway who followed a steadfast, no-nonsense investment strategy to become one of the world&#8217;s wealthiest people and encouraged the super-rich to give mor",
-        "published": "2026-12-01T23:50:26"
+        "title": "5 ways to reclaim your attention from a world designed to take it from you",
+        "url": "https://www.fastcompany.com/91647332/how-to-reclaim-your-attention",
+        "summary": "<p class=\"wp-block-paragraph\">There’s the life you have, and then there’s the life you want. Successfully navigating your way from one to the other relies on controlling what you pay attention to. But that’s not easy when the world, your technology, and even your own brain are constantly pulling you",
+        "published": "2026-12-03T11:00:00"
       },
       {
         "source": "Fast Company",
         "topic": "Innovation",
-        "title": "Why Congress’s permitting bill has divided the climate movement",
-        "url": "https://www.fastcompany.com/91651119/congress-permitting-bill-divided-climate-movement",
-        "summary": "<p class=\"wp-block-paragraph\">Congress’s newly passed permitting bill will make it easier to build clean energy projects. But it will also accelerate fossil fuel development at a time when climate goals are increasingly out of reach—and roll back key provisions of environmental laws like the Clean W",
-        "published": "2026-12-01T23:33:51"
+        "title": "This website is Google Maps for crying on benches",
+        "url": "https://www.fastcompany.com/91651189/this-website-is-google-maps-for-crying-on-benches",
+        "summary": "<p class=\"wp-block-paragraph\">Picture the scene: you’re a young professional in a new city, and you just got an ominous text from your situationship on the subway ride to work. You check your Slack for a distraction and find some harsh feedback from your boss. As you make your way up the stairs to t",
+        "published": "2026-12-03T11:00:00"
       },
       {
         "source": "Fast Company",
         "topic": "Innovation",
-        "title": "Amazon Music Delivered 2026: How to see your most-streamed artists, songs, and albums",
-        "url": "https://www.fastcompany.com/91650725/amazon-music-delivered-2026-how-to-see-your-most-streamed-artists-songs-albums",
-        "summary": "<p class=\"wp-block-paragraph\">Following <a href=\"https://www.fastcompany.com/91647779/spotify-wrapped-2026-is-almost-here-heres-how-to-make-sure-youre-ready\">Spotify Wrapped&#8217;s</a> massive popularity and reach in recent years (some <a href=\"https://www.fastcompany.com/91454685/spotify-wrapped-2",
-        "published": "2026-12-01T21:30:00"
+        "title": "What the SNL ‘Sister’ sketch missed: Your sister’s savings are not a senior-care plan",
+        "url": "https://www.fastcompany.com/91650765/what-the-snl-sister-sketch-missed-your-sisters-savings-are-not-a-senior-care-plan-caregivers-leadership-women-at-work",
+        "summary": "<p class=\"wp-block-paragraph\">The viral “Sister” sketch on <em>Saturday Night Live</em> struck a chord because so many families saw themselves in the story. When an aging parent needs care, one woman often becomes the person everyone counts on. She makes and attends appointments, manages medications",
+        "published": "2026-12-03T10:55:00"
       },
       {
         "source": "Fast Company",
         "topic": "Innovation",
-        "title": "Oxford’s 2026 word of the year leaves some social media users perplexed: ‘No one has ever said this’",
-        "url": "https://www.fastcompany.com/91650669/what-is-slopaganda-oxford-word-year-2026-leaves-some-confused",
-        "summary": "<p class=\"wp-block-paragraph\">Oxford University Press just announced its 2026 word of the year—and much of the internet is confused.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As part of an annual tradition, the dictionary publisher based in Oxford, England, crowned &#8220;slopaganda&#8221; as the definin",
-        "published": "2026-12-01T20:12:00"
-      },
-      {
-        "source": "Fast Company",
-        "topic": "Innovation",
-        "title": "How good is your boss? Here’s how to tell, according to science",
-        "url": "https://www.fastcompany.com/91647661/how-good-is-your-boss-9-tips-science",
-        "summary": "<p class=\"wp-block-paragraph\">Life is not fair. For instance, the <a href=\"https://www.amazon.com/clp/1913083756?lv=shuf&amp;tag=bowen0d-20&amp;channelId=500\" rel=\"noreferrer noopener\" target=\"_blank\">two best predictors</a> of your career success are where you are born and how successful your paren",
-        "published": "2026-12-01T20:10:14"
+        "title": "Before setting your 2027 goals, ask yourself these 5 uncomfortable questions",
+        "url": "https://www.fastcompany.com/91635157/before-setting-your-2027-goals-ask-yourself-these-5-uncomfortable-questions-leadership-goals",
+        "summary": "<p class=\"wp-block-paragraph\">Leaders are reviewing what worked in 2026 and what needs to change in 2027. Managers are being asked to deliver more results with the people and resources they already have. And somewhere in those conversations, <a href=\"https://www.fastcompany.com/section/artificial-in",
+        "published": "2026-12-03T10:37:00"
       },
       {
         "source": "Wired",
         "topic": "Innovation",
-        "title": "TurboTax Full Service Coupons This December 2026",
-        "url": "https://www.wired.com/story/turbotax-coupon/",
-        "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-        "published": "Wed, 02 Dec 2026 06:00:00 +0000"
+        "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
+        "url": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
+        "summary": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
+        "published": "Thu, 03 Dec 2026 12:30:00 +0000"
       },
       {
         "source": "Wired",
         "topic": "Innovation",
-        "title": "20% Off Brooks Promo Code | December 2026",
-        "url": "https://www.wired.com/story/brooks-promo-code/",
-        "summary": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
-        "published": "Wed, 02 Dec 2026 06:00:00 +0000"
+        "title": "Peloton Tread+ Vision Review: Is It Worth It?",
+        "url": "https://www.wired.com/review/review-peloton-tread-plus-vision/",
+        "summary": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything.",
+        "published": "Thu, 03 Dec 2026 12:02:00 +0000"
       },
       {
         "source": "Wired",
         "topic": "Innovation",
-        "title": "Office Depot Coupons: $20 Off December 2026",
-        "url": "https://www.wired.com/story/office-depot-promo-codes/",
-        "summary": "From furniture and ink to professional printing services, use an Office Depot discount code to maximize your savings on every workspace essential.",
-        "published": "Wed, 02 Dec 2026 06:00:00 +0000"
+        "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
+        "url": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
+        "summary": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price.",
+        "published": "Thu, 03 Dec 2026 12:00:00 +0000"
       },
       {
         "source": "Wired",
         "topic": "Innovation",
-        "title": "HostGator Coupon Codes: 76% Off Hosting in December 2026",
-        "url": "https://www.wired.com/story/hostgator-coupon/",
-        "summary": "Unlock massive savings on HostGator web hosting, WordPress, VPS, and business email plans with our exclusive HostGator promo codes and deals.",
-        "published": "Wed, 02 Dec 2026 06:00:00 +0000"
+        "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+        "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+        "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+        "published": "Thu, 03 Dec 2026 12:00:00 +0000"
       },
       {
         "source": "Wired",
         "topic": "Innovation",
-        "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
-        "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
-        "summary": "The massive storm hitting Southern California is causing flooding in the driest place in the US.",
-        "published": "Wed, 02 Dec 2026 01:15:44 +0000"
+        "title": "17 Best White Elephant Gifts, Plus a Prank Box to Put Them In (2026)",
+        "url": "https://www.wired.com/gallery/best-white-elephant-gifts-2026/",
+        "summary": "Bring the gift everyone will want to win at this year’s holiday party, from a cute jacket for a beer can to magnets they’ll wish they could eat.",
+        "published": "Thu, 03 Dec 2026 11:34:00 +0000"
       }
     ],
     "Ecology": [
       {
         "source": "CleanTechnica",
         "topic": "Ecology",
-        "title": "GM Plays The Bee Card To Boost New LMR EV Battery",
-        "url": "https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment/",
-        "summary": "<p>GM pitches leafcutter bees and habitat restoration as part of a marketing plan for its new LMR EV battery, to be introduced in model year 2028.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment/\">GM Plays The Bee Card ",
-        "published": "Wed, 02 Dec 2026 05:17:03 +0000"
+        "title": "Hawaii Imports Fuel to Supplement Its Lone Oil Refinery",
+        "url": "https://cleantechnica.com/2026/12/02/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery/",
+        "summary": "<p>Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren’t just critical for supplying the state—they also move transportation fuels between isla",
+        "published": "Thu, 03 Dec 2026 04:35:05 +0000"
       },
       {
         "source": "CleanTechnica",
         "topic": "Ecology",
-        "title": "Sierra Club Reaction: As Flawed BAAJA Passes the House, Democrats Must Pass Meaningful Affordability, Climate, and Clean Energy Legislation and Hold Trump Accountable",
-        "url": "https://cleantechnica.com/2026/12/01/sierra-club-reaction-as-flawed-baaja-passes-the-house-democrats-must-pass-meaningful-affordability-climate-and-clean-energy-legislation-and-hold-trump-accountable/",
-        "summary": "<p>Washington, DC — Today, the House of Representatives passed the rushed “Bipartisan American Affordability and Jobs Act of 2026.” The bill, negotiated behind closed doors, advanced through lame duck without any hearings, debate, or amendments. In reaction, Sierra Club Executive Director Loren Blac",
-        "published": "Wed, 02 Dec 2026 01:52:52 +0000"
+        "title": "2026 Ride Rewind: Look Back on Your Year with Waymo",
+        "url": "https://cleantechnica.com/2026/12/02/2026-ride-rewind-look-back-on-your-year-with-waymo/",
+        "summary": "<p>2026 wasn’t just a year of miles—it was a year of moments. We danced through Miami with Camila Cabello, rolled into Halloween with Christina Aguilera, ferried soccer fans during the first autonomous World Cup, and cheered alongside San Francisco for the WNBA Champion Valkyries. But the real story",
+        "published": "Thu, 03 Dec 2026 04:19:13 +0000"
       },
       {
         "source": "CleanTechnica",
         "topic": "Ecology",
-        "title": "Important Win in Federal Case to Defend Wisconsin’s Air Pollution Safeguards",
-        "url": "https://cleantechnica.com/2026/12/01/important-win-in-federal-case-to-defend-wisconsins-air-pollution-safeguards/",
-        "summary": "<p>Excess smog pollution in Wisconsin causes $88 million–$112 million in annual health harms. WISCONSIN &#8212; Last week, the Seventh Circuit Court of Appeals delivered an important win the in legal battle to defend Wisconsin from dangerous ozone pollution, also known as smog. On November 24, the C",
-        "published": "Wed, 02 Dec 2026 01:28:49 +0000"
+        "title": "Diesel No Longer Part of Trucking Future, Say Investors",
+        "url": "https://cleantechnica.com/2026/12/02/diesel-no-longer-part-of-trucking-future-say-investors/",
+        "summary": "<p>Investors call on the EU to maintain current truck CO2 reduction targets to ensure the competitivenes of Europe’s trucking industry under increasing global competition. Investors managing a collective €1 trillion in assets are urging the European Commission to protect its existing heavy-duty CO2 ",
+        "published": "Thu, 03 Dec 2026 03:18:23 +0000"
       },
       {
         "source": "CleanTechnica",
         "topic": "Ecology",
-        "title": "Trump Administration Illegally Extends Operations of Another Costly Coal Plant",
-        "url": "https://cleantechnica.com/2026/12/01/trump-administration-illegally-extends-operations-of-another-costly-coal-plant/",
-        "summary": "<p>ORLANDO — Yesterday, Donald Trump’s Department of Energy issued another illegal order extending the operations of the Stanton coal plant in Orlando, Florida. This is the third “emergency” order this facility has received. The Stanton coal plant has been preparing to go into retirement since 2020,",
-        "published": "Wed, 02 Dec 2026 01:15:27 +0000"
+        "title": "Misconceptions About Freight Transport Growth",
+        "url": "https://cleantechnica.com/2026/12/02/misconceptions-about-freight-transport-growth/",
+        "summary": "<p>Arie Bleijenberg breaks down one of the biggest misconceptions in thinking about transport. Cheaper transport is the main cause of the growth in freight transport. Low transport prices make it possible that supply chains cover large geographical areas, which in many cases span the entire globe. T",
+        "published": "Thu, 03 Dec 2026 02:59:26 +0000"
       },
       {
         "source": "CleanTechnica",
         "topic": "Ecology",
-        "title": "Australia, Get Ready — Charge Your Cars!",
-        "url": "https://cleantechnica.com/2026/12/01/australia-get-ready-charge-your-cars/",
-        "summary": "<p>Australia is a land of extremes: storms, winds, rain, sunshine, bushfires — all in abundance. The abundance of rain can lead to rapid growth of vegetation, which then dries out and contributes to wildfires. Australia’s summer lasts from December through to February — though, it can still be quite",
-        "published": "Wed, 02 Dec 2026 00:27:23 +0000"
+        "title": "Forget Antalya: London Is Where The EU Really Has To Stand Its Ground",
+        "url": "https://cleantechnica.com/2026/12/02/forget-antalya-london-is-where-the-eu-really-has-to-stand-its-ground/",
+        "summary": "<p>William Todts explains why sometimes leadership means stepping away from a bad deal COPs are important. We need ambitious global goals. But the looks on the faces of exhausted EU delegates at the end of gruelling negotiations in Turkey said it all. Instead of making meaningful progress, the EU fo",
+        "published": "Thu, 03 Dec 2026 02:42:38 +0000"
       },
       {
         "source": "Electrek",
         "topic": "Ecology",
-        "title": "Fully electric cars just outsold gas cars over a year in an EU first",
-        "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
-        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Model-Y-Standard-AWD.jpg?quality=82&#038;strip=all&#038;w=1548\" /></div><p class=\"wp-block-paragraph\" id=\"h-\">Battery electric cars have been outselling gas cars month after month in the European Union (EU",
-        "published": "Wed, 02 Dec 2026 07:00:00 +0000"
+        "title": "This utility will pay GM EV drivers to let it schedule their charging",
+        "url": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/general-motors-vehicle-to-home-v2h.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">If you drive a GM EV and get your electricity from Baltimore Gas and Electric (BGE), you could ",
+        "published": "Thu, 03 Dec 2026 12:00:00 +0000"
       },
       {
         "source": "Electrek",
         "topic": "Ecology",
-        "title": "Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price",
-        "url": "https://electrek.co/2026/12/01/made-in-china-mercedes-newest-c-class-ev-debuts-with-68-kwh-battery/",
-        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/china_mercedes-c-class.png?w=1600\" /></div><p class=\"wp-block-paragraph\">According to information from the Chinese Ministry of Industry and Information Technology (MIIT), iconic German car brand Mercedes-Benz is",
-        "published": "Wed, 02 Dec 2026 01:54:06 +0000"
+        "title": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
+        "url": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/lyric-vinyl-electric-motorcycle-header.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Electric motorcycles have come a long way in recent years, but sometimes the most exciting ",
+        "published": "Thu, 03 Dec 2026 09:44:56 +0000"
       },
       {
         "source": "Electrek",
         "topic": "Ecology",
-        "title": "Coming to America: Janus battery-swap electric semi gets to work in the US",
-        "url": "https://electrek.co/2026/12/01/coming-to-america-first-janus-electric-semi-gets-to-work-in-the-us/",
-        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Janus-Electric-US_MAIN.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Battery-powered semi truck startup Janus Electric has put its first-ever US diesel-to-electric truck conver",
-        "published": "Wed, 02 Dec 2026 00:30:19 +0000"
+        "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+        "url": "https://electrek.co/2026/12/02/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-Santa-Fe-EREV.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\"><a href=\"https://electrek.co/guides/hyundai/\">Hyundai</a> will launch the new Santa Fe next year, which wil",
+        "published": "Wed, 02 Dec 2026 22:38:45 +0000"
       },
       {
         "source": "Electrek",
         "topic": "Ecology",
-        "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
-        "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
-        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Lucid-Gravity-electric-SUV-range-record.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">The <a href=\"https://electrek.co/guides/lucid-gravity/\">Lucid Gravity </a>drove over 623 ",
-        "published": "Tue, 01 Dec 2026 22:21:17 +0000"
+        "title": "Another Volkswagen Group EV is on its way out in the US",
+        "url": "https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Audi-Q4-e-tron-discontinued.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">The <a href=\"https://electrek.co/guides/audi-q4-e-tron/\">Q4 e-tron</a>, Audi’s most affordable electr",
+        "published": "Wed, 02 Dec 2026 20:51:07 +0000"
       },
       {
         "source": "Electrek",
         "topic": "Ecology",
-        "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
-        "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
-        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Factorial-solid-state-EV-battery-partners.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\"><a href=\"https://electrek.co/guides/factorial-energy/\">Factorial Energy</a> (NASDAQ: FA",
-        "published": "Tue, 01 Dec 2026 20:38:45 +0000"
+        "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+        "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/08/Tesla-SpaceX-terafab.jpeg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ",
+        "published": "Wed, 02 Dec 2026 20:11:09 +0000"
       }
     ],
     "Investor": [
       {
         "source": "Seeking Alpha",
         "topic": "Investor",
-        "title": "Mastercard: Resilient Fundamentals And An Increasingly Powerful Growth Engine",
-        "url": "https://seekingalpha.com/article/4973863-mastercard-resilient-fundamentals-increasingly-powerful-growth-engine?source=feed_all_articles",
+        "title": "Future plc (FRNWF) Q4 2026 Earnings Call Transcript",
+        "url": "https://seekingalpha.com/article/4974380-future-plc-frnwf-q4-2026-earnings-call-transcript?source=feed_all_articles",
         "summary": "",
-        "published": "Wed, 02 Dec 2026 03:34:39 -0500"
+        "published": "Thu, 03 Dec 2026 08:02:26 -0500"
       },
       {
         "source": "Seeking Alpha",
         "topic": "Investor",
-        "title": "Daiichi Life Group, Inc. (DLICY) Q2 2027 Earnings Call Prepared Remarks Transcript",
-        "url": "https://seekingalpha.com/article/4973869-daiichi-life-group-inc-dlicy-q2-2027-earnings-call-prepared-remarks-transcript?source=feed_all_articles",
+        "title": "BlackSky Technology Inc. (BKSY) Analyst/Investor Day Transcript",
+        "url": "https://seekingalpha.com/article/4974342-blacksky-technology-inc-bksy-analyst-investor-day-transcript?source=feed_all_articles",
         "summary": "",
-        "published": "Wed, 02 Dec 2026 03:31:17 -0500"
+        "published": "Thu, 03 Dec 2026 08:02:18 -0500"
       },
       {
         "source": "Seeking Alpha",
         "topic": "Investor",
-        "title": "Franklin New York Intermediate-Term Tax-Free Income Fund Q3 2026 Commentary",
-        "url": "https://seekingalpha.com/article/4973882-franklin-new-york-intermediate-term-tax-free-income-fund-q3-2026-commentary?source=feed_all_articles",
+        "title": "Canadian Imperial Bank of Commerce 2026 Q4 - Results - Earnings Call Presentation",
+        "url": "https://seekingalpha.com/article/4974429-canadian-imperial-bank-of-commerce-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
         "summary": "",
-        "published": "Wed, 02 Dec 2026 03:30:00 -0500"
+        "published": "Thu, 03 Dec 2026 08:01:36 -0500"
       },
       {
         "source": "Seeking Alpha",
         "topic": "Investor",
-        "title": "SMH: Sell After A 17% Bounce (Rating Downgrade)",
-        "url": "https://seekingalpha.com/article/4973860-smh-sell-after-a-17-percent-bounce-downgrade?source=feed_all_articles",
+        "title": "HUTCHMED: New Drug Approvals Keep Me Bullish",
+        "url": "https://seekingalpha.com/article/4974413-hutchmed-new-drug-approvals-keep-me-bullish?source=feed_all_articles",
         "summary": "",
-        "published": "Wed, 02 Dec 2026 03:27:07 -0500"
+        "published": "Thu, 03 Dec 2026 08:00:08 -0500"
       },
       {
         "source": "Seeking Alpha",
         "topic": "Investor",
-        "title": "BNY Mellon Global Real Return Fund Q3 2026 Commentary",
-        "url": "https://seekingalpha.com/article/4973879-bny-mellon-global-real-return-fund-q3-2026-commentary?source=feed_all_articles",
+        "title": "AFOS: Can Beat The Nasdaq And S&P 500 Through 2027",
+        "url": "https://seekingalpha.com/article/4973849-afos-can-beat-the-nasdaq-and-s-and-p-500-through-2027?source=feed_all_articles",
         "summary": "",
-        "published": "Wed, 02 Dec 2026 03:25:00 -0500"
+        "published": "Thu, 03 Dec 2026 08:00:00 -0500"
       },
       {
         "source": "Bloomberg Markets",
         "topic": "Investor",
-        "title": "Gold Fields (GFI) Raises Cash Part of Bid For Miner Northern Star",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star",
-        "summary": "Gold Fields Ltd. sweetened its takeover bid for Australia’s biggest gold miner Northern Star Resources Ltd., lifting the cash component of an earlier offer that was rejected by the target company.",
-        "published": "Wed, 02 Dec 2026 06:36:32 GMT"
+        "title": "Stocks Fall as Bitcoin Rout Spurs Flight From Risk: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+        "summary": "Traders pulled back from risk after a plunge in Bitcoin, sending stocks lower and prompting a flight to the safety of bonds.",
+        "published": "Wed, 02 Dec 2026 22:03:46 GMT"
       },
       {
         "source": "Bloomberg Markets",
         "topic": "Investor",
-        "title": "Bull Markets Don't Go in Straight Lines: Market Analysis",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-02/bull-markets-don-t-go-in-straight-lines-3-minutes-mliv-video",
-        "summary": "Anna Edwards, Guy Johnson, Tom Mackenzie and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-        "published": "Wed, 02 Dec 2026 08:12:47 GMT"
+        "title": "US Data Center Trade 'Very Late Stage:' Orchard Global",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-03/us-data-center-trade-very-late-stage-orchard-global-video",
+        "summary": "Orchard Global CEO Paul Horvath discusses why the US data center trade is past its prime and where the credit investor is putting its money instead on The Opening Trade. \"Now in Europe, there is much less software in Europe. So we are doing meat and potatoes lending: manufacturing companies, food pr",
+        "published": "Thu, 03 Dec 2026 13:02:20 GMT"
       },
       {
         "source": "Bloomberg Markets",
         "topic": "Investor",
-        "title": "Gold Holds Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
-        "summary": "Gold held a decline as strong US jobs data pushed the dollar and Treasury yields higher, affirming bets for an interest-rate hike by the Federal Reserve next week.",
-        "published": "Wed, 02 Dec 2026 00:06:09 GMT"
+        "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
+        "summary": "Global government bonds extended gains after concerns about artificial intelligence security triggered a steep selloff in Bitcoin and banking stocks, raising demand for safer assets.",
+        "published": "Thu, 03 Dec 2026 11:18:39 GMT"
       },
       {
         "source": "Bloomberg Markets",
         "topic": "Investor",
-        "title": "Lunate Targets New Fundraise",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-02/lunate-targets-new-fundraise-video",
-        "summary": "Lunate is looking to raise at least $23 billion for its flagship funds, with firms around the world expressing interest in backing the funds, Bloomberg’s Swetha Gopinath reports.\n (Source: Bloomberg)",
-        "published": "Wed, 02 Dec 2026 07:59:45 GMT"
+        "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
+        "summary": "Claudia Sahm, chief economist at New Century Advisors, says the overall jobs picture “is a good one,” ahead of Friday’s November employment report. She also discusses her concerns over communication from the Federal Reserve, saying she believes the central bank eventually “does the right thing” on g",
+        "published": "Thu, 03 Dec 2026 12:59:38 GMT"
       },
       {
         "source": "Bloomberg Markets",
         "topic": "Investor",
-        "title": "Softbank, BAT Headline $1.5 Billion Equity Deal Boom in India",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-02/softbank-bat-headline-1-5-billion-equity-deal-boom-in-india",
-        "summary": "India’s equity capital markets are extending their revival into December with almost $1.5 billion in block trades and institutional share sales this week adding to the momentum after record foreign buying fueled a rally in local stocks.",
-        "published": "Wed, 02 Dec 2026 07:40:28 GMT"
+        "title": "Sweden Suspends Approval of New Data Center Grid Connections",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/sweden-suspends-approval-of-new-data-center-grid-connections",
+        "summary": "Sweden suspended approvals for major new electricity connections until the end of June as a surge in data-center demand threatens to overwhelm the grid and drive power prices even higher.",
+        "published": "Thu, 03 Dec 2026 12:52:26 GMT"
       }
     ]
   },
   "all_posts": [
+    {
+      "source": "HubSpot Marketing",
+      "topic": "Marketing",
+      "title": "Conversational ads: What they are and how they work",
+      "url": "https://blog.hubspot.com/marketing/conversational-ads",
+      "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/conversational-ads\" title=\"\"> <img alt=\"conversational ads, An illustration of a hand holding a smartphone displaying multiple message bubbles with orange notification icons and a tex",
+      "published": "Wed, 02 Dec 2026 13:55:02 GMT"
+    },
+    {
+      "source": "HubSpot Marketing",
+      "topic": "Marketing",
+      "title": "How to plan a marketing campaign with AI: Step by step",
+      "url": "https://blog.hubspot.com/marketing/ai-campaign-planning",
+      "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/ai-campaign-planning\" title=\"\"> <img alt=\"A robot, a graph, and two illustrations of marketers represent AI Content Planning\" class=\"hs-featured-image\" src=\"https://blog.hubspot.com/h",
+      "published": "Wed, 02 Dec 2026 13:30:02 GMT"
+    },
     {
       "source": "HubSpot Marketing",
       "topic": "Marketing",
@@ -684,20 +700,12 @@
       "published": "Tue, 24 Nov 2026 19:40:04 GMT"
     },
     {
-      "source": "HubSpot Marketing",
+      "source": "Neil Patel",
       "topic": "Marketing",
-      "title": "AI search volatility: What it means for your traffic",
-      "url": "https://blog.hubspot.com/marketing/ai-search-volatility",
-      "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/ai-search-volatility\" title=\"\"> <img alt=\"AI search volatility: A computer monitor displaying an upward trending orange line graph with a pie chart, illustrating search volatility met",
-      "published": "Fri, 20 Nov 2026 13:30:06 GMT"
-    },
-    {
-      "source": "HubSpot Marketing",
-      "topic": "Marketing",
-      "title": "Claude Cowork skills: How they work and what to build",
-      "url": "https://blog.hubspot.com/marketing/claude-cowork-skills",
-      "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/claude-cowork-skills\" title=\"\"> <img alt=\"Illustration of a white file organizer box with orange folders and documents, with a small icon in the top left showing hands organizing file",
-      "published": "Thu, 19 Nov 2026 13:30:03 GMT"
+      "title": "The Authority Paradox: How Smaller Brands Can Win the Game of GEO",
+      "url": "https://neilpatel.com/blog/smaller-brands-geo/",
+      "summary": "Key Takeaways When it comes to GEO strategy, limited brand recognition is one of the top obstacles smaller brands face. AI recommends brands that get talked about, and brands get talked about when AI recommends them. Smaller brands can break that loop without name recognition or a big budget by owni",
+      "published": "Wed, 02 Dec 2026 20:00:00 +0000"
     },
     {
       "source": "Neil Patel",
@@ -730,14 +738,6 @@
       "url": "https://neilpatel.com/blog/local-seo-checker/",
       "summary": "Key Takeaways You search for your own business from your desk and there it is, number two on the map. Looks great. Meanwhile, someone standing six blocks east types the same words into their phone, and you are nowhere on the list. A customer a mile north sees you at number 14. Same keyword, same [&#",
       "published": "Wed, 18 Nov 2026 20:00:00 +0000"
-    },
-    {
-      "source": "Neil Patel",
-      "topic": "Marketing",
-      "title": "GEO vs SEO vs AEO vs LLMO: What’s The Difference?",
-      "url": "https://neilpatel.com/blog/geo-vs-aeo/",
-      "summary": "Key Takeaways If you’ve been doing SEO for a while, you’ve probably noticed a shift. SEO is no longer the only factor to consider in search visibility.&#160; According to Ahrefs research, Google’s AI Overviews are associated with a 58 percent lower click-through rate for top-ranking pages. AI-powere",
-      "published": "Mon, 16 Nov 2026 20:00:00 +0000"
     },
     {
       "source": "Smashing Magazine",
@@ -782,122 +782,146 @@
     {
       "source": "Creative Bloq",
       "topic": "Design",
-      "title": "From Encanto to Hexed, why are Disney's original animations flopping?",
-      "url": "https://www.creativebloq.com/news/from-encanto-to-hexed-the-disney-curse-demands-an-existential-rethink",
-      "summary": "Fans are dissecting the curse of the fifth flop in a row.",
-      "published": "Wed, 02 Dec 2026 08:00:00 +0000"
+      "title": "Everyone's saying the same thing about Spotify Wrapped's Audio Twin feature",
+      "url": "https://www.creativebloq.com/news/everyones-saying-the-same-thing-about-spotify-wrappeds-audio-twin-feature",
+      "summary": "Why would you do this to us, Spotify?",
+      "published": "Thu, 03 Dec 2026 12:08:43 +0000"
     },
     {
       "source": "Creative Bloq",
       "topic": "Design",
-      "title": "'Slopaganda': Oxford's word of the year puts a name on 2026's shocking AI advertising trend",
-      "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
-      "summary": "And I can predict the word of 2027 already.",
-      "published": "Wed, 02 Dec 2026 07:00:00 +0000"
+      "title": "UV mapping explained: how to make 2D images work with 3D models",
+      "url": "https://www.creativebloq.com/how-to/uv-mapping-explained-how-to-make-2d-images-work-with-3d-models",
+      "summary": "Can UV maps help your 3D model?",
+      "published": "Thu, 03 Dec 2026 11:00:00 +0000"
     },
     {
       "source": "Creative Bloq",
       "topic": "Design",
-      "title": "I've been told I sit weirdly in chairs so naturally I'm intrigued by these cross-legged chair deals",
-      "url": "https://www.creativebloq.com/deals/ive-been-told-i-sit-weirdly-in-chairs-so-naturally-im-intrigued-by-these-cross-legged-chair-deals",
-      "summary": "You can still save 15% on these HOMRELEXA \"ADHD\" chairs.",
-      "published": "Tue, 01 Dec 2026 18:07:59 +0000"
+      "title": "Patreon trashes delivery drones for ingenious holiday campaign",
+      "url": "https://www.creativebloq.com/news/patreons-ingenious-holiday-campaign-revalues-the-worst-gift",
+      "summary": "(But is it a little too confusing?)",
+      "published": "Thu, 03 Dec 2026 10:00:00 +0000"
     },
     {
       "source": "Creative Bloq",
       "topic": "Design",
-      "title": "How Vietnamese history inspired this dragon attack scene made in Photoshop",
-      "url": "https://www.creativebloq.com/how-to/how-vietnamese-history-inspired-this-dragon-attack-scene-made-in-photoshop",
-      "summary": "\"A solid foundation built on good references is essential for high-quality artwork,\" says artist Nien Minh.",
-      "published": "Tue, 01 Dec 2026 16:25:31 +0000"
+      "title": "Royal Mail pays homage to 70s logo in cheeky festive campaign",
+      "url": "https://www.creativebloq.com/news/royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign",
+      "summary": "Uncommon Creative Studio delivers a playful take on the 500-year-old brand.",
+      "published": "Thu, 03 Dec 2026 09:00:00 +0000"
     },
     {
       "source": "Creative Bloq",
       "topic": "Design",
-      "title": "This super helpful 3D Printing tool is  still 20% off",
-      "url": "https://www.creativebloq.com/advice/this-super-helpful-3d-printing-tool-is-still-20-percent-off",
-      "summary": "The HOZO NeoSander changed how I clean up my prints, thanks to its precise grit and controlled sanding heads.",
-      "published": "Tue, 01 Dec 2026 15:30:00 +0000"
+      "title": "This free anti-AI font was designed to fool the bots",
+      "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+      "summary": "Sans AI looks like Courier but becomes nonsense when it’s scraped.",
+      "published": "Thu, 03 Dec 2026 08:00:00 +0000"
     },
     {
       "source": "TechCrunch",
       "topic": "Tech",
-      "title": "Europe’s Planet A looks beyond climate tech with new $215M fund",
-      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
-      "summary": "Planet A is no longer a climate-specific fund. With a new, bigger fund, it now plans to invest in early stage European startups working on tech that are good for society as well as the planet.",
-      "published": "Wed, 02 Dec 2026 07:00:00 +0000"
+      "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here’s how it will build one.",
+      "url": "https://techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one/",
+      "summary": "Inertia Enterprises wants to build a power plant with 1,000 lasers, but first it needs to build one. Here's how that will happen.",
+      "published": "Thu, 03 Dec 2026 13:00:00 +0000"
     },
     {
       "source": "TechCrunch",
       "topic": "Tech",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "published": "Tue, 01 Dec 2026 23:45:58 +0000"
+      "title": "This geothermal startup is betting lasers can slash drilling costs 95%",
+      "url": "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/",
+      "summary": "Superhot rock geothermal could end debates about data center power, and TerraWave says its lasers could cut drilling costs by 20x.",
+      "published": "Thu, 03 Dec 2026 11:00:00 +0000"
     },
     {
       "source": "TechCrunch",
       "topic": "Tech",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "published": "Tue, 01 Dec 2026 23:25:16 +0000"
+      "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+      "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+      "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+      "published": "Thu, 03 Dec 2026 05:00:00 +0000"
     },
     {
       "source": "TechCrunch",
       "topic": "Tech",
-      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
-      "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-      "published": "Tue, 01 Dec 2026 23:00:00 +0000"
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "published": "Thu, 03 Dec 2026 02:10:36 +0000"
     },
     {
       "source": "TechCrunch",
       "topic": "Tech",
-      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
-      "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
-      "summary": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
-      "published": "Tue, 01 Dec 2026 21:34:28 +0000"
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "published": "Thu, 03 Dec 2026 01:44:59 +0000"
     },
     {
       "source": "The Verge",
       "topic": "Tech",
-      "title": "Congress passed a giant infrastructure bill",
-      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
-      "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects - including those for energy-hungry AI data c",
-      "published": "2026-12-01T17:59:01-05:00"
+      "title": "2026 showed that Windows cannot be Xbox",
+      "url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+      "summary": "One year ago, Microsoft said it would make Windows \"the best place to play.\" The company had just recently released its first \"Xbox\" handhelds, marketing the new Ally portables as the way to \"#playALLYourgames.\" While the handhelds technically were Windows PCs, the company kept dropping hints that t",
+      "published": "2026-12-03T07:00:00-05:00"
     },
     {
       "source": "The Verge",
       "topic": "Tech",
-      "title": "Jensen Huang’s congressional gauntlet is just getting started",
-      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
-      "summary": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export contro",
-      "published": "2026-12-01T17:53:54-05:00"
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government &#8204;guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, C",
+      "published": "2026-12-03T05:28:30-05:00"
     },
     {
       "source": "The Verge",
       "topic": "Tech",
-      "title": "Itch.io announces indie game festival after Steam cancellation",
-      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
-      "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a w",
-      "published": "2026-12-01T17:30:58-05:00"
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "summary": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang'",
+      "published": "2026-12-02T21:27:25-05:00"
     },
     {
       "source": "The Verge",
       "topic": "Tech",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" o",
-      "published": "2026-12-01T17:15:33-05:00"
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "summary": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gami",
+      "published": "2026-12-02T18:27:44-05:00"
     },
     {
       "source": "The Verge",
       "topic": "Tech",
-      "title": "Best Buy is selling physical movies in stores again",
-      "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
-      "summary": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CE",
-      "published": "2026-12-01T16:33:49-05:00"
+      "title": "The iPhone Duo might have more hinge issues",
+      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "summary": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run ",
+      "published": "2026-12-02T18:04:30-05:00"
+    },
+    {
+      "source": "The Brick Fan",
+      "topic": "Lego",
+      "title": "LEGO Technic 2027 Ferrari F80 Car (42248) Officially Announced",
+      "url": "https://www.thebrickfan.com/lego-technic-2027-ferrari-f80-car-42248-officially-announced/",
+      "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fferrari-f80-car-42248\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Technic-Ferrari-F80-Car-42248.jpg\" width=\"600",
+      "published": "Thu, 03 Dec 2026 00:30:43 +0000"
+    },
+    {
+      "source": "The Brick Fan",
+      "topic": "Lego",
+      "title": "LEGO SMART Play All-in-One Activator (with SMART Brick) (72118) Officially Announced",
+      "url": "https://www.thebrickfan.com/lego-smart-play-all-in-one-activator-with-smart-brick-72118-officially-announced/",
+      "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fall-in-one-activator-72118\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-SMART-Play-All-in-One-Activator-with-SMA",
+      "published": "Wed, 02 Dec 2026 15:14:38 +0000"
+    },
+    {
+      "source": "The Brick Fan",
+      "topic": "Lego",
+      "title": "LEGO Botanicals Mini Poinsettias (40903) GWP Now Available on LEGO Shop",
+      "url": "https://www.thebrickfan.com/lego-botanicals-mini-poinsettias-40903-gwp-now-available-on-lego-shop/",
+      "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3A%2F%2Fwww.lego.com%2Fen-us\" target=\"new\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/11/LEGO-Botanicals-Mini-Poinsettias-40903.jpg\" width=\"600/\" /></a></center></p>\n<p>The <a ",
+      "published": "Wed, 02 Dec 2026 14:57:32 +0000"
     },
     {
       "source": "The Brick Fan",
@@ -916,68 +940,60 @@
       "published": "Wed, 02 Dec 2026 04:41:03 +0000"
     },
     {
-      "source": "The Brick Fan",
+      "source": "Brickset",
       "topic": "Lego",
-      "title": "LEGO Speed Champions Lamborghini Fenomeno Super Sports Car (77280) Officially Announced",
-      "url": "https://www.thebrickfan.com/lego-speed-champions-lamborghini-fenomeno-super-sports-car-77280-officially-announced/",
-      "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2flamborghini-fenomeno-77280\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Speed-Champions-Lamborghini-Fenomeno-772",
-      "published": "Wed, 02 Dec 2026 04:36:05 +0000"
-    },
-    {
-      "source": "The Brick Fan",
-      "topic": "Lego",
-      "title": "LEGO Technic 2027 Ferrari F80 Car (42248) Officially Announced",
-      "url": "https://www.thebrickfan.com/lego-technic-2027-ferrari-f80-car-42248-officially-announced/",
-      "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fferrari-f80-car-42248\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Technic-Ferrari-F80-Car-42248.jpg\" width=\"600",
-      "published": "Wed, 02 Dec 2026 04:29:43 +0000"
-    },
-    {
-      "source": "The Brick Fan",
-      "topic": "Lego",
-      "title": "LEGO City 2027 Sets Officially Announced",
-      "url": "https://www.thebrickfan.com/lego-city-2027-sets-officially-announced/",
-      "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fmodular-police-station-with-police-car-60535\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-City-Modular-Police-St",
-      "published": "Wed, 02 Dec 2026 04:20:13 +0000"
+      "title": "City Advent Calendar  - Day 3",
+      "url": "https://brickset.com/article/136211",
+      "summary": "<img alt=\"City Advent Calendar  - Day 3\" src=\"https://images.brickset.com/news/thumbs/large/city3.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>I have been quite satisfied with the start to this year's City Advent Calendar and I am hoping to find another minifigure-scale toy next, perhaps si",
+      "published": "Thu, 03 Dec 2026 13:00:00 GMT"
     },
     {
       "source": "Brickset",
       "topic": "Lego",
-      "title": "2027 LEGO The Lord of the Rings BrickHeadz unveiled, including the Witch-king!",
-      "url": "https://brickset.com/article/136774",
-      "summary": "<img alt=\"2027 LEGO The Lord of the Rings BrickHeadz unveiled, including the Witch-king!\" src=\"https://images.brickset.com/news/thumbs/large/136774_40995_WEB_PRI_NOBG_PTzhMe0TTsln.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>BrickHeadz is celebrating its tenth anniversary next year, so we c",
-      "published": "Wed, 02 Dec 2026 05:30:00 GMT"
+      "title": "Friends Advent Calendar  - Day 3",
+      "url": "https://brickset.com/article/136187",
+      "summary": "<img alt=\"Friends Advent Calendar  - Day 3\" src=\"https://images.brickset.com/news/thumbs/large/Friends3.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Yesterday set the scene for a snowy walk for Aliya and the Friends.  Not much of a theme yet, but I'm sure one will develop over the coming da",
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT"
     },
     {
       "source": "Brickset",
       "topic": "Lego",
-      "title": "LEGO Botanicals 11518 Lovely Plants official images!",
-      "url": "https://brickset.com/article/136773",
-      "summary": "<img alt=\"LEGO Botanicals 11518 Lovely Plants official images!\" src=\"https://images.brickset.com/news/thumbs/large/136773_11518_Prod_DFLqiwBsEyHZ.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>The Botanicals <a href=\"https://brickset.com/sets/theme-Botanicals/subtheme-Happy-Plants\">Happy Plan",
-      "published": "Wed, 02 Dec 2026 05:00:00 GMT"
+      "title": "Disney Advent Calendar  - Day 3",
+      "url": "https://brickset.com/article/136163",
+      "summary": "<img alt=\"Disney Advent Calendar  - Day 3\" src=\"https://images.brickset.com/news/thumbs/large/Disney3.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>The first two days of the calendar have been Cinderella, and something from the Cinderella movies, so I expect now that the first few days of th",
+      "published": "Thu, 03 Dec 2026 11:00:00 GMT"
     },
     {
       "source": "Brickset",
       "topic": "Lego",
-      "title": "More 2027 LEGO Friends sets revealed!",
-      "url": "https://brickset.com/article/136757",
-      "summary": "<img alt=\"More 2027 LEGO Friends sets revealed!\" src=\"https://images.brickset.com/news/thumbs/large/136757_42728_Prod_J5Vsp3lKU11d.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Three 2027 Friends sets were <a href=\"https://brickset.com/article/135733\">unveiled</a> in October, and three more ",
-      "published": "Wed, 02 Dec 2026 04:30:00 GMT"
+      "title": "Which is the best modular building? The final",
+      "url": "https://brickset.com/article/136825",
+      "summary": "<img alt=\"Which is the best modular building? The final\" src=\"https://images.brickset.com/news/thumbs/large/136825_combined-image.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Over the last month or so we've been conducting a knockout competition to determine which modular building is your f",
+      "published": "Thu, 03 Dec 2026 09:30:00 GMT"
     },
     {
       "source": "Brickset",
       "topic": "Lego",
-      "title": "2027 LEGO Creator official images!",
-      "url": "https://brickset.com/article/136755",
-      "summary": "<img alt=\"2027 LEGO Creator official images!\" src=\"https://images.brickset.com/news/thumbs/large/136755_31397_Prod_kW8E65HrelOI.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>There have been over 600 Creator sets released since the theme began in 2001, but never one quite like 31397 Kawaii St",
-      "published": "Wed, 02 Dec 2026 04:00:00 GMT"
+      "title": "Random set of the day: Detective's Office",
+      "url": "https://brickset.com/article/136820",
+      "summary": "<img alt=\"Random set of the day: Detective's Office\" src=\"https://images.brickset.com/sets/small/10246-1.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Today's random set is <a href=\"https://brickset.com/sets/10246-1\">10246</a> Detective's Office, released during 2015. It's one of <a href=\"ht",
+      "published": "Thu, 03 Dec 2026 03:01:02 GMT"
     },
     {
-      "source": "Brickset",
+      "source": "Brothers Brick",
       "topic": "Lego",
-      "title": "LEGO SMART Play All-in-One Activator announced!",
-      "url": "https://brickset.com/article/136763",
-      "summary": "<img alt=\"LEGO SMART Play All-in-One Activator announced!\" src=\"https://images.brickset.com/news/thumbs/large/136763_72118_Box1_v29_TB4tRUlLri1H.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>LEGO SMART Play has been heavily criticized since its launch in March, with one of the main issues be",
-      "published": "Wed, 02 Dec 2026 03:30:00 GMT"
+      "title": "TBB Advent Calendar 2026 rundown with Brickbot_Studio – Day 2",
+      "url": "https://www.brothers-brick.com/2026/12/02/tbb-advent-calendar-2026-rundown-with-brickbot_studio-day-2/",
+      "summary": "<p>Hey folks, Brickbot_Studio back again, and it&#8217;s that time of year! Trees are being decorated, wine is being mulled, and we&#8217;re continuing our daily reviews of the 2026 LEGO Advent Calendars, with five calendars to crack open and 24 days of surprises to explore. As in previous years, we",
+      "published": "Wed, 02 Dec 2026 14:00:58 +0000"
+    },
+    {
+      "source": "Brothers Brick",
+      "topic": "Lego",
+      "title": "2027 sets revealed, including Dune Sandworm, F1 cars, and new Cutelings theme [News]",
+      "url": "https://www.brothers-brick.com/2026/12/01/2027-sets-revealed-including-dune-sandworm-f1-cars-and-new-cutelings-theme-news/",
+      "summary": "<p>While most of us are pondering what LEGO set might make a good Christmas present, LEGO themselves are already looking ahead to 2027. Today has seen a host of new sets unveiled, the most eye-catching of which is the imposing 11392 Dune: Shai-Hulud &#8211; Sandworm of Arrakis (phew, that&#8217;s a ",
+      "published": "Tue, 01 Dec 2026 22:00:35 +0000"
     },
     {
       "source": "Brothers Brick",
@@ -1004,20 +1020,28 @@
       "published": "Mon, 30 Nov 2026 14:00:41 +0000"
     },
     {
-      "source": "Brothers Brick",
-      "topic": "Lego",
-      "title": "LEGO Star Wars 75467 A New Hope Movie Poster: may the wedge plates be with you [Review]",
-      "url": "https://www.brothers-brick.com/2026/11/29/lego-star-wars-75467-a-new-hope-movie-poster-may-the-wedge-plates-be-with-you-review/",
-      "summary": "<p>A 50th birthday is always worth finding a special way to celebrate. LEGO is pulling out all the stops to mark five decades since the original Star Wars released, with a range of playsets that include minifigures based on the film&#8217;s concept art. But the older LEGO Star Wars fan is catered fo",
-      "published": "Sun, 29 Nov 2026 18:00:28 +0000"
+      "source": "MIT Technology Review",
+      "topic": "Innovation",
+      "title": "How renewables can work together for cheaper power",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc",
+      "published": "Wed, 02 Dec 2026 17:01:00 +0000"
     },
     {
-      "source": "Brothers Brick",
-      "topic": "Lego",
-      "title": "We’ll risk this wasp’s sting for a look at its beautiful flower",
-      "url": "https://www.brothers-brick.com/2026/11/27/well-risk-this-wasps-sting-for-a-look-at-its-beautiful-flower/",
-      "summary": "<p>A wise man once wrote: to make a great LEGO build, you don&#8217;t necessarily need many parts; you just need many of one part. I&#8217;m pretty sure I read that on this website, actually, wisdom notwithstanding. Anyway, the reason I mention it is because of this wasp that j6Crash (AKA Crash or B",
-      "published": "Fri, 27 Nov 2026 16:00:12 +0000"
+      "source": "MIT Technology Review",
+      "topic": "Innovation",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to Ch",
+      "published": "Wed, 02 Dec 2026 13:10:00 +0000"
+    },
+    {
+      "source": "MIT Technology Review",
+      "topic": "Innovation",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Hucki",
+      "published": "Wed, 02 Dec 2026 10:00:00 +0000"
     },
     {
       "source": "MIT Technology Review",
@@ -1036,268 +1060,244 @@
       "published": "Tue, 01 Dec 2026 13:10:00 +0000"
     },
     {
-      "source": "MIT Technology Review",
+      "source": "Fast Company",
       "topic": "Innovation",
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
-      "published": "Tue, 01 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "source": "MIT Technology Review",
-      "topic": "Innovation",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
-      "published": "Tue, 01 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "source": "MIT Technology Review",
-      "topic": "Innovation",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
-      "published": "Tue, 01 Dec 2026 10:25:16 +0000"
+      "title": "The data center backlash: Was Trump wrong to support a blanket approval of data centers?",
+      "url": "https://www.fastcompany.com/91643385/the-data-center-backlash-was-trump-wrong-to-support-a-blanket-approval-of-data-centers-ai-technology-data-centers",
+      "summary": "<p class=\"wp-block-paragraph\">Whichever side of the data center debate you&#8217;re on, it’s undeniable that the backlash against them has become a political battleground. Results of the midterm elections show that voters <a href=\"https://www.cnbc.com/2026/11/04/data-center-ballot-measures-2026-midt",
+      "published": "2026-12-03T11:01:00"
     },
     {
       "source": "Fast Company",
       "topic": "Innovation",
-      "title": "Warren Buffett, billionaire philanthropist and Berkshire Hathaway’s ‘Oracle of Omaha,’ dies at 96",
-      "url": "https://www.fastcompany.com/91651320/warren-buffett-dies-at-96-berkshire-hathaway-oracle-of-omaha-remembered",
-      "summary": "<p class=\"wp-block-paragraph\"><a href=\"https://apnews.com/hub/warren-buffett\">Warren Buffett</a>, the low-key billionaire behind Berkshire Hathaway who followed a steadfast, no-nonsense investment strategy to become one of the world&#8217;s wealthiest people and encouraged the super-rich to give mor",
-      "published": "2026-12-01T23:50:26"
+      "title": "5 ways to reclaim your attention from a world designed to take it from you",
+      "url": "https://www.fastcompany.com/91647332/how-to-reclaim-your-attention",
+      "summary": "<p class=\"wp-block-paragraph\">There’s the life you have, and then there’s the life you want. Successfully navigating your way from one to the other relies on controlling what you pay attention to. But that’s not easy when the world, your technology, and even your own brain are constantly pulling you",
+      "published": "2026-12-03T11:00:00"
     },
     {
       "source": "Fast Company",
       "topic": "Innovation",
-      "title": "Why Congress’s permitting bill has divided the climate movement",
-      "url": "https://www.fastcompany.com/91651119/congress-permitting-bill-divided-climate-movement",
-      "summary": "<p class=\"wp-block-paragraph\">Congress’s newly passed permitting bill will make it easier to build clean energy projects. But it will also accelerate fossil fuel development at a time when climate goals are increasingly out of reach—and roll back key provisions of environmental laws like the Clean W",
-      "published": "2026-12-01T23:33:51"
+      "title": "This website is Google Maps for crying on benches",
+      "url": "https://www.fastcompany.com/91651189/this-website-is-google-maps-for-crying-on-benches",
+      "summary": "<p class=\"wp-block-paragraph\">Picture the scene: you’re a young professional in a new city, and you just got an ominous text from your situationship on the subway ride to work. You check your Slack for a distraction and find some harsh feedback from your boss. As you make your way up the stairs to t",
+      "published": "2026-12-03T11:00:00"
     },
     {
       "source": "Fast Company",
       "topic": "Innovation",
-      "title": "Amazon Music Delivered 2026: How to see your most-streamed artists, songs, and albums",
-      "url": "https://www.fastcompany.com/91650725/amazon-music-delivered-2026-how-to-see-your-most-streamed-artists-songs-albums",
-      "summary": "<p class=\"wp-block-paragraph\">Following <a href=\"https://www.fastcompany.com/91647779/spotify-wrapped-2026-is-almost-here-heres-how-to-make-sure-youre-ready\">Spotify Wrapped&#8217;s</a> massive popularity and reach in recent years (some <a href=\"https://www.fastcompany.com/91454685/spotify-wrapped-2",
-      "published": "2026-12-01T21:30:00"
+      "title": "What the SNL ‘Sister’ sketch missed: Your sister’s savings are not a senior-care plan",
+      "url": "https://www.fastcompany.com/91650765/what-the-snl-sister-sketch-missed-your-sisters-savings-are-not-a-senior-care-plan-caregivers-leadership-women-at-work",
+      "summary": "<p class=\"wp-block-paragraph\">The viral “Sister” sketch on <em>Saturday Night Live</em> struck a chord because so many families saw themselves in the story. When an aging parent needs care, one woman often becomes the person everyone counts on. She makes and attends appointments, manages medications",
+      "published": "2026-12-03T10:55:00"
     },
     {
       "source": "Fast Company",
       "topic": "Innovation",
-      "title": "Oxford’s 2026 word of the year leaves some social media users perplexed: ‘No one has ever said this’",
-      "url": "https://www.fastcompany.com/91650669/what-is-slopaganda-oxford-word-year-2026-leaves-some-confused",
-      "summary": "<p class=\"wp-block-paragraph\">Oxford University Press just announced its 2026 word of the year—and much of the internet is confused.</p>\n\n\n\n<p class=\"wp-block-paragraph\">As part of an annual tradition, the dictionary publisher based in Oxford, England, crowned &#8220;slopaganda&#8221; as the definin",
-      "published": "2026-12-01T20:12:00"
-    },
-    {
-      "source": "Fast Company",
-      "topic": "Innovation",
-      "title": "How good is your boss? Here’s how to tell, according to science",
-      "url": "https://www.fastcompany.com/91647661/how-good-is-your-boss-9-tips-science",
-      "summary": "<p class=\"wp-block-paragraph\">Life is not fair. For instance, the <a href=\"https://www.amazon.com/clp/1913083756?lv=shuf&amp;tag=bowen0d-20&amp;channelId=500\" rel=\"noreferrer noopener\" target=\"_blank\">two best predictors</a> of your career success are where you are born and how successful your paren",
-      "published": "2026-12-01T20:10:14"
+      "title": "Before setting your 2027 goals, ask yourself these 5 uncomfortable questions",
+      "url": "https://www.fastcompany.com/91635157/before-setting-your-2027-goals-ask-yourself-these-5-uncomfortable-questions-leadership-goals",
+      "summary": "<p class=\"wp-block-paragraph\">Leaders are reviewing what worked in 2026 and what needs to change in 2027. Managers are being asked to deliver more results with the people and resources they already have. And somewhere in those conversations, <a href=\"https://www.fastcompany.com/section/artificial-in",
+      "published": "2026-12-03T10:37:00"
     },
     {
       "source": "Wired",
       "topic": "Innovation",
-      "title": "TurboTax Full Service Coupons This December 2026",
-      "url": "https://www.wired.com/story/turbotax-coupon/",
-      "summary": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-      "published": "Wed, 02 Dec 2026 06:00:00 +0000"
+      "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
+      "url": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
+      "summary": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
+      "published": "Thu, 03 Dec 2026 12:30:00 +0000"
     },
     {
       "source": "Wired",
       "topic": "Innovation",
-      "title": "20% Off Brooks Promo Code | December 2026",
-      "url": "https://www.wired.com/story/brooks-promo-code/",
-      "summary": "Enjoy 20% off your first order with a Brooks coupon code, plus top discounts and deals on our favorite Brooks running shoes.",
-      "published": "Wed, 02 Dec 2026 06:00:00 +0000"
+      "title": "Peloton Tread+ Vision Review: Is It Worth It?",
+      "url": "https://www.wired.com/review/review-peloton-tread-plus-vision/",
+      "summary": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything.",
+      "published": "Thu, 03 Dec 2026 12:02:00 +0000"
     },
     {
       "source": "Wired",
       "topic": "Innovation",
-      "title": "Office Depot Coupons: $20 Off December 2026",
-      "url": "https://www.wired.com/story/office-depot-promo-codes/",
-      "summary": "From furniture and ink to professional printing services, use an Office Depot discount code to maximize your savings on every workspace essential.",
-      "published": "Wed, 02 Dec 2026 06:00:00 +0000"
+      "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
+      "url": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
+      "summary": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price.",
+      "published": "Thu, 03 Dec 2026 12:00:00 +0000"
     },
     {
       "source": "Wired",
       "topic": "Innovation",
-      "title": "HostGator Coupon Codes: 76% Off Hosting in December 2026",
-      "url": "https://www.wired.com/story/hostgator-coupon/",
-      "summary": "Unlock massive savings on HostGator web hosting, WordPress, VPS, and business email plans with our exclusive HostGator promo codes and deals.",
-      "published": "Wed, 02 Dec 2026 06:00:00 +0000"
+      "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+      "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+      "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+      "published": "Thu, 03 Dec 2026 12:00:00 +0000"
     },
     {
       "source": "Wired",
       "topic": "Innovation",
-      "title": "Death Valley Got More Rain Today Than It Normally Does in a Year",
-      "url": "https://www.wired.com/story/death-valley-got-as-much-rain-today-as-it-normally-does-in-a-year/",
-      "summary": "The massive storm hitting Southern California is causing flooding in the driest place in the US.",
-      "published": "Wed, 02 Dec 2026 01:15:44 +0000"
+      "title": "17 Best White Elephant Gifts, Plus a Prank Box to Put Them In (2026)",
+      "url": "https://www.wired.com/gallery/best-white-elephant-gifts-2026/",
+      "summary": "Bring the gift everyone will want to win at this year’s holiday party, from a cute jacket for a beer can to magnets they’ll wish they could eat.",
+      "published": "Thu, 03 Dec 2026 11:34:00 +0000"
     },
     {
       "source": "CleanTechnica",
       "topic": "Ecology",
-      "title": "GM Plays The Bee Card To Boost New LMR EV Battery",
-      "url": "https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment/",
-      "summary": "<p>GM pitches leafcutter bees and habitat restoration as part of a marketing plan for its new LMR EV battery, to be introduced in model year 2028.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment/\">GM Plays The Bee Card ",
-      "published": "Wed, 02 Dec 2026 05:17:03 +0000"
+      "title": "Hawaii Imports Fuel to Supplement Its Lone Oil Refinery",
+      "url": "https://cleantechnica.com/2026/12/02/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery/",
+      "summary": "<p>Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren’t just critical for supplying the state—they also move transportation fuels between isla",
+      "published": "Thu, 03 Dec 2026 04:35:05 +0000"
     },
     {
       "source": "CleanTechnica",
       "topic": "Ecology",
-      "title": "Sierra Club Reaction: As Flawed BAAJA Passes the House, Democrats Must Pass Meaningful Affordability, Climate, and Clean Energy Legislation and Hold Trump Accountable",
-      "url": "https://cleantechnica.com/2026/12/01/sierra-club-reaction-as-flawed-baaja-passes-the-house-democrats-must-pass-meaningful-affordability-climate-and-clean-energy-legislation-and-hold-trump-accountable/",
-      "summary": "<p>Washington, DC — Today, the House of Representatives passed the rushed “Bipartisan American Affordability and Jobs Act of 2026.” The bill, negotiated behind closed doors, advanced through lame duck without any hearings, debate, or amendments. In reaction, Sierra Club Executive Director Loren Blac",
-      "published": "Wed, 02 Dec 2026 01:52:52 +0000"
+      "title": "2026 Ride Rewind: Look Back on Your Year with Waymo",
+      "url": "https://cleantechnica.com/2026/12/02/2026-ride-rewind-look-back-on-your-year-with-waymo/",
+      "summary": "<p>2026 wasn’t just a year of miles—it was a year of moments. We danced through Miami with Camila Cabello, rolled into Halloween with Christina Aguilera, ferried soccer fans during the first autonomous World Cup, and cheered alongside San Francisco for the WNBA Champion Valkyries. But the real story",
+      "published": "Thu, 03 Dec 2026 04:19:13 +0000"
     },
     {
       "source": "CleanTechnica",
       "topic": "Ecology",
-      "title": "Important Win in Federal Case to Defend Wisconsin’s Air Pollution Safeguards",
-      "url": "https://cleantechnica.com/2026/12/01/important-win-in-federal-case-to-defend-wisconsins-air-pollution-safeguards/",
-      "summary": "<p>Excess smog pollution in Wisconsin causes $88 million–$112 million in annual health harms. WISCONSIN &#8212; Last week, the Seventh Circuit Court of Appeals delivered an important win the in legal battle to defend Wisconsin from dangerous ozone pollution, also known as smog. On November 24, the C",
-      "published": "Wed, 02 Dec 2026 01:28:49 +0000"
+      "title": "Diesel No Longer Part of Trucking Future, Say Investors",
+      "url": "https://cleantechnica.com/2026/12/02/diesel-no-longer-part-of-trucking-future-say-investors/",
+      "summary": "<p>Investors call on the EU to maintain current truck CO2 reduction targets to ensure the competitivenes of Europe’s trucking industry under increasing global competition. Investors managing a collective €1 trillion in assets are urging the European Commission to protect its existing heavy-duty CO2 ",
+      "published": "Thu, 03 Dec 2026 03:18:23 +0000"
     },
     {
       "source": "CleanTechnica",
       "topic": "Ecology",
-      "title": "Trump Administration Illegally Extends Operations of Another Costly Coal Plant",
-      "url": "https://cleantechnica.com/2026/12/01/trump-administration-illegally-extends-operations-of-another-costly-coal-plant/",
-      "summary": "<p>ORLANDO — Yesterday, Donald Trump’s Department of Energy issued another illegal order extending the operations of the Stanton coal plant in Orlando, Florida. This is the third “emergency” order this facility has received. The Stanton coal plant has been preparing to go into retirement since 2020,",
-      "published": "Wed, 02 Dec 2026 01:15:27 +0000"
+      "title": "Misconceptions About Freight Transport Growth",
+      "url": "https://cleantechnica.com/2026/12/02/misconceptions-about-freight-transport-growth/",
+      "summary": "<p>Arie Bleijenberg breaks down one of the biggest misconceptions in thinking about transport. Cheaper transport is the main cause of the growth in freight transport. Low transport prices make it possible that supply chains cover large geographical areas, which in many cases span the entire globe. T",
+      "published": "Thu, 03 Dec 2026 02:59:26 +0000"
     },
     {
       "source": "CleanTechnica",
       "topic": "Ecology",
-      "title": "Australia, Get Ready — Charge Your Cars!",
-      "url": "https://cleantechnica.com/2026/12/01/australia-get-ready-charge-your-cars/",
-      "summary": "<p>Australia is a land of extremes: storms, winds, rain, sunshine, bushfires — all in abundance. The abundance of rain can lead to rapid growth of vegetation, which then dries out and contributes to wildfires. Australia’s summer lasts from December through to February — though, it can still be quite",
-      "published": "Wed, 02 Dec 2026 00:27:23 +0000"
+      "title": "Forget Antalya: London Is Where The EU Really Has To Stand Its Ground",
+      "url": "https://cleantechnica.com/2026/12/02/forget-antalya-london-is-where-the-eu-really-has-to-stand-its-ground/",
+      "summary": "<p>William Todts explains why sometimes leadership means stepping away from a bad deal COPs are important. We need ambitious global goals. But the looks on the faces of exhausted EU delegates at the end of gruelling negotiations in Turkey said it all. Instead of making meaningful progress, the EU fo",
+      "published": "Thu, 03 Dec 2026 02:42:38 +0000"
     },
     {
       "source": "Electrek",
       "topic": "Ecology",
-      "title": "Fully electric cars just outsold gas cars over a year in an EU first",
-      "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first/",
-      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/02/Tesla-Model-Y-Standard-AWD.jpg?quality=82&#038;strip=all&#038;w=1548\" /></div><p class=\"wp-block-paragraph\" id=\"h-\">Battery electric cars have been outselling gas cars month after month in the European Union (EU",
-      "published": "Wed, 02 Dec 2026 07:00:00 +0000"
+      "title": "This utility will pay GM EV drivers to let it schedule their charging",
+      "url": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/general-motors-vehicle-to-home-v2h.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">If you drive a GM EV and get your electricity from Baltimore Gas and Electric (BGE), you could ",
+      "published": "Thu, 03 Dec 2026 12:00:00 +0000"
     },
     {
       "source": "Electrek",
       "topic": "Ecology",
-      "title": "Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price",
-      "url": "https://electrek.co/2026/12/01/made-in-china-mercedes-newest-c-class-ev-debuts-with-68-kwh-battery/",
-      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/china_mercedes-c-class.png?w=1600\" /></div><p class=\"wp-block-paragraph\">According to information from the Chinese Ministry of Industry and Information Technology (MIIT), iconic German car brand Mercedes-Benz is",
-      "published": "Wed, 02 Dec 2026 01:54:06 +0000"
+      "title": "This retro electric motorcycle packs 65 mph performance into a lightweight, affordable package",
+      "url": "https://electrek.co/2026/12/03/this-retro-electric-motorcycle-packs-65-mph-performance-into-a-lightweight-affordable-package/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/lyric-vinyl-electric-motorcycle-header.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Electric motorcycles have come a long way in recent years, but sometimes the most exciting ",
+      "published": "Thu, 03 Dec 2026 09:44:56 +0000"
     },
     {
       "source": "Electrek",
       "topic": "Ecology",
-      "title": "Coming to America: Janus battery-swap electric semi gets to work in the US",
-      "url": "https://electrek.co/2026/12/01/coming-to-america-first-janus-electric-semi-gets-to-work-in-the-us/",
-      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Janus-Electric-US_MAIN.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Battery-powered semi truck startup Janus Electric has put its first-ever US diesel-to-electric truck conver",
-      "published": "Wed, 02 Dec 2026 00:30:19 +0000"
+      "title": "Hyundai’s next Santa Fe is coming in 2027 with a 600-mile-range EREV",
+      "url": "https://electrek.co/2026/12/02/hyundais-next-santa-fe-2027-600-mile-range-erev/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-Santa-Fe-EREV.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\"><a href=\"https://electrek.co/guides/hyundai/\">Hyundai</a> will launch the new Santa Fe next year, which wil",
+      "published": "Wed, 02 Dec 2026 22:38:45 +0000"
     },
     {
       "source": "Electrek",
       "topic": "Ecology",
-      "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
-      "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record/",
-      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Lucid-Gravity-electric-SUV-range-record.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">The <a href=\"https://electrek.co/guides/lucid-gravity/\">Lucid Gravity </a>drove over 623 ",
-      "published": "Tue, 01 Dec 2026 22:21:17 +0000"
+      "title": "Another Volkswagen Group EV is on its way out in the US",
+      "url": "https://electrek.co/2026/12/02/another-volkswagen-group-ev-on-its-way-out-us/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Audi-Q4-e-tron-discontinued.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">The <a href=\"https://electrek.co/guides/audi-q4-e-tron/\">Q4 e-tron</a>, Audi’s most affordable electr",
+      "published": "Wed, 02 Dec 2026 20:51:07 +0000"
     },
     {
       "source": "Electrek",
       "topic": "Ecology",
-      "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
-      "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker/",
-      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Factorial-solid-state-EV-battery-partners.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\"><a href=\"https://electrek.co/guides/factorial-energy/\">Factorial Energy</a> (NASDAQ: FA",
-      "published": "Tue, 01 Dec 2026 20:38:45 +0000"
+      "title": "Terafab, Musk’s case for a Tesla-SpaceX merger, is already slipping",
+      "url": "https://electrek.co/2026/12/02/tesla-spacex-terafab-merger-delay-asml-intel/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/08/Tesla-SpaceX-terafab.jpeg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Terafab, the chip venture SpaceX and Tesla launched in March, is already behind schedule. Delivery of a key ",
+      "published": "Wed, 02 Dec 2026 20:11:09 +0000"
     },
     {
       "source": "Seeking Alpha",
       "topic": "Investor",
-      "title": "Mastercard: Resilient Fundamentals And An Increasingly Powerful Growth Engine",
-      "url": "https://seekingalpha.com/article/4973863-mastercard-resilient-fundamentals-increasingly-powerful-growth-engine?source=feed_all_articles",
+      "title": "Future plc (FRNWF) Q4 2026 Earnings Call Transcript",
+      "url": "https://seekingalpha.com/article/4974380-future-plc-frnwf-q4-2026-earnings-call-transcript?source=feed_all_articles",
       "summary": "",
-      "published": "Wed, 02 Dec 2026 03:34:39 -0500"
+      "published": "Thu, 03 Dec 2026 08:02:26 -0500"
     },
     {
       "source": "Seeking Alpha",
       "topic": "Investor",
-      "title": "Daiichi Life Group, Inc. (DLICY) Q2 2027 Earnings Call Prepared Remarks Transcript",
-      "url": "https://seekingalpha.com/article/4973869-daiichi-life-group-inc-dlicy-q2-2027-earnings-call-prepared-remarks-transcript?source=feed_all_articles",
+      "title": "BlackSky Technology Inc. (BKSY) Analyst/Investor Day Transcript",
+      "url": "https://seekingalpha.com/article/4974342-blacksky-technology-inc-bksy-analyst-investor-day-transcript?source=feed_all_articles",
       "summary": "",
-      "published": "Wed, 02 Dec 2026 03:31:17 -0500"
+      "published": "Thu, 03 Dec 2026 08:02:18 -0500"
     },
     {
       "source": "Seeking Alpha",
       "topic": "Investor",
-      "title": "Franklin New York Intermediate-Term Tax-Free Income Fund Q3 2026 Commentary",
-      "url": "https://seekingalpha.com/article/4973882-franklin-new-york-intermediate-term-tax-free-income-fund-q3-2026-commentary?source=feed_all_articles",
+      "title": "Canadian Imperial Bank of Commerce 2026 Q4 - Results - Earnings Call Presentation",
+      "url": "https://seekingalpha.com/article/4974429-canadian-imperial-bank-of-commerce-2026-q4-results-earnings-call-presentation?source=feed_all_articles",
       "summary": "",
-      "published": "Wed, 02 Dec 2026 03:30:00 -0500"
+      "published": "Thu, 03 Dec 2026 08:01:36 -0500"
     },
     {
       "source": "Seeking Alpha",
       "topic": "Investor",
-      "title": "SMH: Sell After A 17% Bounce (Rating Downgrade)",
-      "url": "https://seekingalpha.com/article/4973860-smh-sell-after-a-17-percent-bounce-downgrade?source=feed_all_articles",
+      "title": "HUTCHMED: New Drug Approvals Keep Me Bullish",
+      "url": "https://seekingalpha.com/article/4974413-hutchmed-new-drug-approvals-keep-me-bullish?source=feed_all_articles",
       "summary": "",
-      "published": "Wed, 02 Dec 2026 03:27:07 -0500"
+      "published": "Thu, 03 Dec 2026 08:00:08 -0500"
     },
     {
       "source": "Seeking Alpha",
       "topic": "Investor",
-      "title": "BNY Mellon Global Real Return Fund Q3 2026 Commentary",
-      "url": "https://seekingalpha.com/article/4973879-bny-mellon-global-real-return-fund-q3-2026-commentary?source=feed_all_articles",
+      "title": "AFOS: Can Beat The Nasdaq And S&P 500 Through 2027",
+      "url": "https://seekingalpha.com/article/4973849-afos-can-beat-the-nasdaq-and-s-and-p-500-through-2027?source=feed_all_articles",
       "summary": "",
-      "published": "Wed, 02 Dec 2026 03:25:00 -0500"
+      "published": "Thu, 03 Dec 2026 08:00:00 -0500"
     },
     {
       "source": "Bloomberg Markets",
       "topic": "Investor",
-      "title": "Gold Fields (GFI) Raises Cash Part of Bid For Miner Northern Star",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star",
-      "summary": "Gold Fields Ltd. sweetened its takeover bid for Australia’s biggest gold miner Northern Star Resources Ltd., lifting the cash component of an earlier offer that was rejected by the target company.",
-      "published": "Wed, 02 Dec 2026 06:36:32 GMT"
+      "title": "Stocks Fall as Bitcoin Rout Spurs Flight From Risk: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+      "summary": "Traders pulled back from risk after a plunge in Bitcoin, sending stocks lower and prompting a flight to the safety of bonds.",
+      "published": "Wed, 02 Dec 2026 22:03:46 GMT"
     },
     {
       "source": "Bloomberg Markets",
       "topic": "Investor",
-      "title": "Bull Markets Don't Go in Straight Lines: Market Analysis",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/bull-markets-don-t-go-in-straight-lines-3-minutes-mliv-video",
-      "summary": "Anna Edwards, Guy Johnson, Tom Mackenzie and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
-      "published": "Wed, 02 Dec 2026 08:12:47 GMT"
+      "title": "US Data Center Trade 'Very Late Stage:' Orchard Global",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/us-data-center-trade-very-late-stage-orchard-global-video",
+      "summary": "Orchard Global CEO Paul Horvath discusses why the US data center trade is past its prime and where the credit investor is putting its money instead on The Opening Trade. \"Now in Europe, there is much less software in Europe. So we are doing meat and potatoes lending: manufacturing companies, food pr",
+      "published": "Thu, 03 Dec 2026 13:02:20 GMT"
     },
     {
       "source": "Bloomberg Markets",
       "topic": "Investor",
-      "title": "Gold Holds Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high",
-      "summary": "Gold held a decline as strong US jobs data pushed the dollar and Treasury yields higher, affirming bets for an interest-rate hike by the Federal Reserve next week.",
-      "published": "Wed, 02 Dec 2026 00:06:09 GMT"
+      "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/global-bonds-rally-as-bitcoin-plunge-spurs-demand-for-havens",
+      "summary": "Global government bonds extended gains after concerns about artificial intelligence security triggered a steep selloff in Bitcoin and banking stocks, raising demand for safer assets.",
+      "published": "Thu, 03 Dec 2026 11:18:39 GMT"
     },
     {
       "source": "Bloomberg Markets",
       "topic": "Investor",
-      "title": "Lunate Targets New Fundraise",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/lunate-targets-new-fundraise-video",
-      "summary": "Lunate is looking to raise at least $23 billion for its flagship funds, with firms around the world expressing interest in backing the funds, Bloomberg’s Swetha Gopinath reports.\n (Source: Bloomberg)",
-      "published": "Wed, 02 Dec 2026 07:59:45 GMT"
+      "title": "Economist Sahm Sees ‘Good’ US Jobs Picture, Fed Tension on Rate Path",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/economist-sahm-sees-good-jobs-picture-fed-rate-tension-video",
+      "summary": "Claudia Sahm, chief economist at New Century Advisors, says the overall jobs picture “is a good one,” ahead of Friday’s November employment report. She also discusses her concerns over communication from the Federal Reserve, saying she believes the central bank eventually “does the right thing” on g",
+      "published": "Thu, 03 Dec 2026 12:59:38 GMT"
     },
     {
       "source": "Bloomberg Markets",
       "topic": "Investor",
-      "title": "Softbank, BAT Headline $1.5 Billion Equity Deal Boom in India",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/softbank-bat-headline-1-5-billion-equity-deal-boom-in-india",
-      "summary": "India’s equity capital markets are extending their revival into December with almost $1.5 billion in block trades and institutional share sales this week adding to the momentum after record foreign buying fueled a rally in local stocks.",
-      "published": "Wed, 02 Dec 2026 07:40:28 GMT"
+      "title": "Sweden Suspends Approval of New Data Center Grid Connections",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/sweden-suspends-approval-of-new-data-center-grid-connections",
+      "summary": "Sweden suspended approvals for major new electricity connections until the end of June as a surge in data-center demand threatens to overwhelm the grid and drive power prices even higher.",
+      "published": "Thu, 03 Dec 2026 12:52:26 GMT"
     }
   ]
 }
