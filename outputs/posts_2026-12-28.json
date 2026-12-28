@@ -1,0 +1,1303 @@
+{
+  "date": "2026-12-28",
+  "generated": "2026-12-28T21:25:28.349113Z",
+  "total_posts": 80,
+  "by_topic": {
+    "Marketing": [
+      {
+        "source": "HubSpot Marketing",
+        "topic": "Marketing",
+        "title": "How to build AI agents without coding",
+        "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding",
+        "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/build-ai-agents-without-coding\" title=\"\"> <img alt=\"Build AI agents without coding featured image with AI robot graphic\" class=\"hs-featured-image\" src=\"https://blog.hubspot.com/hubfs/",
+        "published": "Mon, 28 Dec 2026 14:10:02 GMT"
+      },
+      {
+        "source": "HubSpot Marketing",
+        "topic": "Marketing",
+        "title": "7 email automation workflows to set up in HubSpot",
+        "url": "https://blog.hubspot.com/marketing/email-automation-workflows",
+        "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/email-automation-workflows\" title=\"\"> <img alt=\"email marketing automation\" class=\"hs-featured-image\" src=\"https://blog.hubspot.com/hubfs/blogbot/email-marketing-automation-featured-3",
+        "published": "Mon, 28 Dec 2026 13:50:01 GMT"
+      },
+      {
+        "source": "HubSpot Marketing",
+        "topic": "Marketing",
+        "title": "How campaign management improves marketing ROI",
+        "url": "https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi",
+        "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi\" title=\"\"> <img alt=\"campaign management\" class=\"hs-featured-image\" src=\"https://blog.hubspot.com/hubfs/blogbot/campaign-management-improve-m",
+        "published": "Thu, 24 Dec 2026 01:35:02 GMT"
+      },
+      {
+        "source": "HubSpot Marketing",
+        "topic": "Marketing",
+        "title": "Streamline marketing operations workflows in HubSpot",
+        "url": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows",
+        "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows\" title=\"\"> <img alt=\"Illustration of three marketing team members collaborating around a pie chart dashboard\" class=\"hs-featured-image\" src=\"",
+        "published": "Thu, 24 Dec 2026 01:15:01 GMT"
+      },
+      {
+        "source": "HubSpot Marketing",
+        "topic": "Marketing",
+        "title": "AI agents for CRM: What they do and how to use them",
+        "url": "https://blog.hubspot.com/marketing/ai-agents-for-crm",
+        "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/ai-agents-for-crm\" title=\"\"> <img alt=\"Illustrated dashboard showing AI agents for CRM with contact profile, documents, charts, and messaging elements\" class=\"hs-featured-image\" src=\"",
+        "published": "Tue, 22 Dec 2026 13:30:01 GMT"
+      },
+      {
+        "source": "Neil Patel",
+        "topic": "Marketing",
+        "title": "Manual Placements Removed for Sales and Leads: What This Means for Meta Ads",
+        "url": "https://neilpatel.com/blog/manual-placements-removed/",
+        "summary": "Key Takeaways What Happens to Your Meta Ad Placements When Manual Selection Goes Away? If you’ve used the ad set to decide where your ads run, that control is moving. Meta is removing ad set-level manual placement selection for campaigns using the Sales, Leads, and App promotion objectives, while Aw",
+        "published": "Fri, 25 Dec 2026 20:00:00 +0000"
+      },
+      {
+        "source": "Neil Patel",
+        "topic": "Marketing",
+        "title": "Reddit Goes Logged-In Only: What This Means for Marketers",
+        "url": "https://neilpatel.com/blog/reddit-logged-in-only/",
+        "summary": "Key Takeaways Is Reddit About to Hand Your First-Party Content an Opening? What happens to the “real opinions” searches when the biggest source of them goes behind a login? That’s the question Reddit just raised. Co-founder and chief executive officer (CEO) Steve Huffman told shareholders the platfo",
+        "published": "Wed, 23 Dec 2026 20:00:00 +0000"
+      },
+      {
+        "source": "Neil Patel",
+        "topic": "Marketing",
+        "title": "What to Learn from ChatGPT’s Attribution Wakeup Call",
+        "url": "https://neilpatel.com/blog/chatgpt-ai-attribution-error/",
+        "summary": "Key Takeaways Is Your AI Attribution Measuring Performance or Measuring a Bug? Can you trust the AI referral numbers in your dashboard? That question got sharper when ChatGPT briefly stopped adding UTM tracking parameters to its outbound links, the small tags that tell analytics tools where a visito",
+        "published": "Mon, 21 Dec 2026 20:00:00 +0000"
+      },
+      {
+        "source": "Neil Patel",
+        "topic": "Marketing",
+        "title": "How to Find Old Tweets in 2027",
+        "url": "https://neilpatel.com/blog/old-tweets/",
+        "summary": "Key Takeaways X (formerly Twitter) is a powerful tool for businesses and individuals alike. It’s a platform to share news, connect with customers, and communicate ideas. If you’re like me and have been active on the platform for years, you may wonder from time to time: how can I find old tweets? May",
+        "published": "Fri, 18 Dec 2026 20:00:00 +0000"
+      },
+      {
+        "source": "Neil Patel",
+        "topic": "Marketing",
+        "title": "How to Perform a Reverse Video Search in the AI Search Era",
+        "url": "https://neilpatel.com/blog/reverse-video-search/",
+        "summary": "Key Takeaways Are you unsure about the source of a video? Or perhaps you’re looking for similar niche content? Then I’ve got the perfect technique for you. It’s called “reverse video search,” where you search by video to see where it originated from.&#160;Once you know&#160;how to reverse search a v",
+        "published": "Wed, 16 Dec 2026 20:00:00 +0000"
+      }
+    ],
+    "Design": [
+      {
+        "source": "Smashing Magazine",
+        "topic": "Design",
+        "title": "Designing AI Recommendations Users Can Own",
+        "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+        "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and r",
+        "published": "Tue, 22 Dec 2026 13:00:00 GMT"
+      },
+      {
+        "source": "Smashing Magazine",
+        "topic": "Design",
+        "title": "The Accessibility Debt Of Vibe Coding",
+        "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+        "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+        "published": "Thu, 17 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "source": "Smashing Magazine",
+        "topic": "Design",
+        "title": "Debugging Mobile Applications On Real Devices",
+        "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+        "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+        "published": "Tue, 15 Dec 2026 10:00:00 GMT"
+      },
+      {
+        "source": "Smashing Magazine",
+        "topic": "Design",
+        "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+        "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+        "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and acc",
+        "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "source": "Smashing Magazine",
+        "topic": "Design",
+        "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+        "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+        "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. <a href=\"https://www.smashingmagazine.com/printed-books/maturing-design-systems/\">Pre-order the print edition</a> ",
+        "published": "Wed, 09 Dec 2026 11:00:00 GMT"
+      },
+      {
+        "source": "Creative Bloq",
+        "topic": "Design",
+        "title": "The ideal budget 3D printer for beginners has $70 off in the Elegoo New Year sale",
+        "url": "https://www.creativebloq.com/deals/the-ideal-budget-3d-printer-for-beginners-has-usd70-off-in-the-elegoo-new-year-sale",
+        "summary": "The Centauri Carbon 2 Combo is now just $379.",
+        "published": "Mon, 28 Dec 2026 16:22:30 +0000"
+      },
+      {
+        "source": "Creative Bloq",
+        "topic": "Design",
+        "title": "The best logo of 2026 shows the enduring power of minimalist design",
+        "url": "https://www.creativebloq.com/news/the-best-logo-of-2026-shows-the-enduring-power-of-minimalist-design",
+        "summary": "The clever repurposing of an old symbol got utilitarian design down to a tee.",
+        "published": "Mon, 28 Dec 2026 15:28:33 +0000"
+      },
+      {
+        "source": "Creative Bloq",
+        "topic": "Design",
+        "title": "The big CG and animation trends that will shape 2027, according to Autodesk",
+        "url": "https://www.creativebloq.com/features/the-big-cg-and-animation-trends-that-will-shape-2027-according-to-autodesk",
+        "summary": "From AI taking over production workflows to indie filmmakers challenging Hollywood, Autodesk's Matt Sivertson shares his predictions for the year ahead.",
+        "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+      },
+      {
+        "source": "Creative Bloq",
+        "topic": "Design",
+        "title": "Got a new drawing tablet? These 9 accessories will make it even better to use",
+        "url": "https://www.creativebloq.com/deals/got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-to-use",
+        "summary": "Shortcut remotes, paper-feel nibs, stands and more for Wacom, Huion and XPPen tablets.",
+        "published": "Mon, 28 Dec 2026 08:39:40 +0000"
+      },
+      {
+        "source": "Creative Bloq",
+        "topic": "Design",
+        "title": "The best animated films of 2026, from Pixar's Hoppers to Laika's Wildwood",
+        "url": "https://www.creativebloq.com/news/the-best-animated-films-of-2026-from-pixars-hoppers-to-laikas-wildwood",
+        "summary": "Do you agree with our selection?",
+        "published": "Sun, 27 Dec 2026 17:22:27 +0000"
+      }
+    ],
+    "Tech": [
+      {
+        "source": "TechCrunch",
+        "topic": "Tech",
+        "title": "Megaspeed now faces criminal charges in Singapore",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+        "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+        "published": "Mon, 28 Dec 2026 21:24:37 +0000"
+      },
+      {
+        "source": "TechCrunch",
+        "topic": "Tech",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "published": "Mon, 28 Dec 2026 20:33:01 +0000"
+      },
+      {
+        "source": "TechCrunch",
+        "topic": "Tech",
+        "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+        "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+        "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+        "published": "Mon, 28 Dec 2026 19:41:10 +0000"
+      },
+      {
+        "source": "TechCrunch",
+        "topic": "Tech",
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+        "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+        "published": "Mon, 28 Dec 2026 19:08:14 +0000"
+      },
+      {
+        "source": "TechCrunch",
+        "topic": "Tech",
+        "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "published": "Mon, 28 Dec 2026 16:00:00 +0000"
+      },
+      {
+        "source": "The Verge",
+        "topic": "Tech",
+        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+        "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+        "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best pri",
+        "published": "2026-12-28T12:16:06-05:00"
+      },
+      {
+        "source": "The Verge",
+        "topic": "Tech",
+        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it inv",
+        "published": "2026-12-28T10:46:39-05:00"
+      },
+      {
+        "source": "The Verge",
+        "topic": "Tech",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+        "published": "2026-12-28T10:13:10-05:00"
+      },
+      {
+        "source": "The Verge",
+        "topic": "Tech",
+        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+        "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+        "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with A",
+        "published": "2026-12-28T09:00:00-05:00"
+      },
+      {
+        "source": "The Verge",
+        "topic": "Tech",
+        "title": "I’m ready to hand my inbox over to AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+        "published": "2026-12-28T08:00:00-05:00"
+      }
+    ],
+    "Lego": [
+      {
+        "source": "The Brick Fan",
+        "topic": "Lego",
+        "title": "LEGO Speed Champions F1 Collector’s Pack (66839) Revealed – Pre-order Today",
+        "url": "https://www.thebrickfan.com/lego-speed-champions-f1-collectors-pack-66839-revealed-pre-order-today/",
+        "summary": "<p><center><a href=\"https://link.amazon/B0bQoWfbd\" target=\"_blank\"><img src=\"https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81xCbrHAu5L._AC_SL1500_.jpg\" width=\"600/\" /></a></center></p>\n<p>Last month, LEGO revealed the new <a href=\"https://www.thebrickfan.com/lego",
+        "published": "Sun, 27 Dec 2026 15:00:56 +0000"
+      },
+      {
+        "source": "The Brick Fan",
+        "topic": "Lego",
+        "title": "LEGO Creator Parakeets on Floral Branch (50038) GWP Officially Announced",
+        "url": "https://www.thebrickfan.com/lego-creator-parakeets-on-floral-branch-50038-gwp-officially-announced/",
+        "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3A%2F%2Fwww.lego.com%2Fen-us\" target=\"new\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Creator-Parakeets-on-Floral-Branch-50038.jpg\" width=\"600/\" /></a></center></p>\n<p>",
+        "published": "Sun, 27 Dec 2026 01:32:23 +0000"
+      },
+      {
+        "source": "The Brick Fan",
+        "topic": "Lego",
+        "title": "LEGO Icons Ticket Booth (50029) GWP Officially Announced",
+        "url": "https://www.thebrickfan.com/lego-icons-ticket-booth-50029-gwp-officially-announced/",
+        "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fclock-tower-11391\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Icons-Ticket-Booth-50029.jpg\" width=\"600/\" /></a>",
+        "published": "Sun, 27 Dec 2026 01:22:01 +0000"
+      },
+      {
+        "source": "The Brick Fan",
+        "topic": "Lego",
+        "title": "LEGO Ideas December 26 Update",
+        "url": "https://www.thebrickfan.com/lego-ideas-december-26-update/",
+        "summary": "<p><center><img src=\"https://ideascdn.lego.com/media/generate/lego_ci/16b166c8-0187-416d-bcd7-826e5d9b9673/original:0:0/webp\" width=\"600/\" /></center></p>\n<p>It was a rather okay week for the <a href=\"https://beta.ideas.lego.com/product-ideas?milestones=achieved_support\" rel=\"noopener\" target=\"_blan",
+        "published": "Sat, 26 Dec 2026 15:28:54 +0000"
+      },
+      {
+        "source": "The Brick Fan",
+        "topic": "Lego",
+        "title": "LEGO Creator Celebration Series: Gingerbread Train Ornament (40777) GWP Returns + 2x Insiders Points on Select Sets",
+        "url": "https://www.thebrickfan.com/lego-creator-celebration-series-gingerbread-train-ornament-40777-gwp-returns-2x-insiders-points-on-select-sets/",
+        "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3A%2F%2Fwww.lego.com%2Fen-us\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2025/12/LEGO-Creator-Celebration-Series-4-Gingerbread-Train-Ornament-40777.jpg\" width=\"600/\"",
+        "published": "Sat, 26 Dec 2026 05:31:09 +0000"
+      },
+      {
+        "source": "Brickset",
+        "topic": "Lego",
+        "title": "Which 2026 sets did we buy the most of?",
+        "url": "https://brickset.com/article/137458",
+        "summary": "<img alt=\"Which 2026 sets did we buy the most of?\" src=\"https://images.brickset.com/news/thumbs/large/137458_composite.png\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Our annual <a href=\"https://brickset.com/article/137483/brickset-awards-2026-nominations\">Brickset Awards</a> have just kicked ",
+        "published": "Mon, 28 Dec 2026 14:00:00 GMT"
+      },
+      {
+        "source": "Brickset",
+        "topic": "Lego",
+        "title": "Customising your Brickset experience",
+        "url": "https://brickset.com/article/137507",
+        "summary": "<img alt=\"Customising your Brickset experience\" src=\"https://brickset.com/assets/images/logo/logo.png\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>I've just added a couple of new customisation features to the site, and rearranged others, so I thought it would be a good idea to explain what's av",
+        "published": "Mon, 28 Dec 2026 12:00:00 GMT"
+      },
+      {
+        "source": "Brickset",
+        "topic": "Lego",
+        "title": "Random set of the day: Off-Road",
+        "url": "https://brickset.com/article/137502",
+        "summary": "<img alt=\"Random set of the day: Off-Road\" src=\"https://images.brickset.com/sets/small/30283-1.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Today's random set is <a href=\"https://brickset.com/sets/30283-1\">30283</a> Off-Road, released during 2015. It's one of <a href=\"https://brickset.com/s",
+        "published": "Mon, 28 Dec 2026 03:01:04 GMT"
+      },
+      {
+        "source": "Brickset",
+        "topic": "Lego",
+        "title": "Random figure of the day: njo0838",
+        "url": "https://brickset.com/article/137501",
+        "summary": "<img alt=\"Random figure of the day: njo0838\" src=\"https://img.bricklink.com/ItemImage/MN/0/njo0838.png\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Today's random figure is <a href=\"https://brickset.com/minifigs/njo0838\">njo0838</a> <em>Dojo Kid</em>, a <a href=\"https://brickset.com/minifigs/ca",
+        "published": "Mon, 28 Dec 2026 02:01:10 GMT"
+      },
+      {
+        "source": "Brickset",
+        "topic": "Lego",
+        "title": "Recent reviews",
+        "url": "https://brickset.com/article/137498",
+        "summary": "<p>These are the reviews that we've published recently:</p><table class=\"reviewlist\"><tr><td class=\"col1\"><img src=\"https://images.brickset.com/sets/small/72052-1.jpg\" /></td><td><h3><a href=\"https://brickset.com/article/137477\">72052 Mario's Pipe Jump</a></h3>An affordable entry into the new world ",
+        "published": "Sun, 27 Dec 2026 23:01:03 GMT"
+      },
+      {
+        "source": "Brothers Brick",
+        "topic": "Lego",
+        "title": "TBB Advent Calendar 2026 rundown with Brickbot_Studio – Day 24",
+        "url": "https://www.brothers-brick.com/2026/12/24/tbb-advent-calendar-2026-rundown-with-brickbot_studio-day-24/",
+        "summary": "<p>Hey folks, Brickbot_Studio back again, and it&#8217;s that time of year! Trees are being decorated, wine is being mulled, and we&#8217;re continuing our daily reviews of the 2026 LEGO Advent Calendars, with five calendars to crack open and 24 days of surprises to explore. As in previous years, we",
+        "published": "Thu, 24 Dec 2026 14:00:02 +0000"
+      },
+      {
+        "source": "Brothers Brick",
+        "topic": "Lego",
+        "title": "TBB Advent Calendar 2026 rundown with Brickbot_Studio – Day 23",
+        "url": "https://www.brothers-brick.com/2026/12/23/tbb-advent-calendar-2026-rundown-with-brickbot_studio-day-23/",
+        "summary": "<p>Hey folks, Brickbot_Studio back again, and it&#8217;s that time of year! Trees are being decorated, wine is being mulled, and we&#8217;re continuing our daily reviews of the 2026 LEGO Advent Calendars, with five calendars to crack open and 24 days of surprises to explore. As in previous years, we",
+        "published": "Wed, 23 Dec 2026 14:00:14 +0000"
+      },
+      {
+        "source": "Brothers Brick",
+        "topic": "Lego",
+        "title": "Overcoming builders’ block with fin-tastic results",
+        "url": "https://www.brothers-brick.com/2026/12/22/overcoming-builders-block-with-fin-tastic-results/",
+        "summary": "<p>It&#8217;s been a couple of months since we&#8217;ve heard from LEGO constraction phenom Nathan Don, AKA Woomy World. In all honesty, we were expecting that he had already turned in for the festive period &#8211; and it sounds like he thought the same too! But he had one more creation in store fo",
+        "published": "Wed, 23 Dec 2026 00:00:02 +0000"
+      },
+      {
+        "source": "Brothers Brick",
+        "topic": "Lego",
+        "title": "TBB Advent Calendar 2026 rundown with Brickbot_Studio – Day 22",
+        "url": "https://www.brothers-brick.com/2026/12/22/tbb-advent-calendar-2026-rundown-with-brickbot_studio-day-22/",
+        "summary": "<p>Hey folks, Brickbot_Studio back again, and it&#8217;s that time of year! Trees are being decorated, wine is being mulled, and we&#8217;re continuing our daily reviews of the 2026 LEGO Advent Calendars, with five calendars to crack open and 24 days of surprises to explore. As in previous years, we",
+        "published": "Tue, 22 Dec 2026 14:00:00 +0000"
+      },
+      {
+        "source": "Brothers Brick",
+        "topic": "Lego",
+        "title": "There’s something shady about this painting",
+        "url": "https://www.brothers-brick.com/2026/12/21/theres-something-shady-about-this-painting/",
+        "summary": "<p>It&#8217;s not often that a LEGO creation can blur the lines between artwork and build, but if you squint your eyes for a blurry picture you may have a hard time determining whether or not this piece is built out of bricks or streaks on a canvas. Brique Logique delivers an absolutely stunning dis",
+        "published": "Tue, 22 Dec 2026 00:00:12 +0000"
+      }
+    ],
+    "Innovation": [
+      {
+        "source": "MIT Technology Review",
+        "topic": "Innovation",
+        "title": "This invisible light could make indoor air safer",
+        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
+        "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+      },
+      {
+        "source": "MIT Technology Review",
+        "topic": "Innovation",
+        "title": "What’s next in space for 2027",
+        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+        "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
+        "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+      },
+      {
+        "source": "MIT Technology Review",
+        "topic": "Innovation",
+        "title": "Tiny trackers are unlocking the lives of insects",
+        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+        "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching ",
+        "published": "Fri, 25 Dec 2026 10:00:00 +0000"
+      },
+      {
+        "source": "MIT Technology Review",
+        "topic": "Innovation",
+        "title": "AI is giving people an extreme case of future shock",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
+        "published": "Thu, 24 Dec 2026 10:00:00 +0000"
+      },
+      {
+        "source": "MIT Technology Review",
+        "topic": "Innovation",
+        "title": "The problem with crop-based jet fuel",
+        "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+        "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
+        "published": "Wed, 23 Dec 2026 17:00:00 +0000"
+      },
+      {
+        "source": "Fast Company",
+        "topic": "Innovation",
+        "title": "Why schools need to rethink their approach to fighting addiction",
+        "url": "https://www.fastcompany.com/91664174/why-schools-need-to-rethink-their-approach-to-fighting-addiction",
+        "summary": "<p class=\"wp-block-paragraph\">Educators are navigating an even more complex environment than ever before: students faced with a new landscape of addiction ranging from social media to cannabis and nicotine. The return to school after the New Year is a natural moment for students and educators to res",
+        "published": "2026-12-28T20:00:00"
+      },
+      {
+        "source": "Fast Company",
+        "topic": "Innovation",
+        "title": "Over 73? Missing this December 31 deadline could trigger a 25% IRS penalty",
+        "url": "https://www.fastcompany.com/91664077/over-73-missing-this-december-31-deadline-could-trigger-a-25-irs-penalty",
+        "summary": "<p class=\"wp-block-paragraph\">The stretch between Christmas and New Year’s is famously sleepy, but you might have a few tasks left to check off before popping the champagne this year.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Most people would probably prefer to put off worrying about tax season for at l",
+        "published": "2026-12-28T19:45:00"
+      },
+      {
+        "source": "Fast Company",
+        "topic": "Innovation",
+        "title": "Stocks fall after U.S. strikes on Cuba and chipmakers pull back",
+        "url": "https://www.fastcompany.com/91664135/stocks-markets-ai-trump-oil",
+        "summary": "<p class=\"wp-block-paragraph\">Stocks on Wall Street lost ground Monday amid a decline in shares of chipmakers and a pullback in travel-related companies following <a href=\"https://www.fastcompany.com/91664126/us-cuba-attack-trump-what-to-know\">U.S. strikes on Cuba’s drone and missile program</a>.</p",
+        "published": "2026-12-28T19:24:02"
+      },
+      {
+        "source": "Fast Company",
+        "topic": "Innovation",
+        "title": "Your phone could soon be asking how old you are. Here’s why",
+        "url": "https://www.fastcompany.com/91663741/your-phone-could-soon-be-asking-how-old-you-are-heres-why",
+        "summary": "<p class=\"wp-block-paragraph\">New safety rules designed to protect kids on the internet are just around the corner.</p>\n\n\n\n<p class=\"wp-block-paragraph\">California passed a new online age verification law for minors last year in a unanimous vote, and the new rules are set to go into effect on Januar",
+        "published": "2026-12-28T19:00:00"
+      },
+      {
+        "source": "Fast Company",
+        "topic": "Innovation",
+        "title": "AI will not cure cancer by 2036. The reasons should change how you run your company",
+        "url": "https://www.fastcompany.com/91662396/ai-will-not-cure-cancer-by-2036-business",
+        "summary": "<p class=\"wp-block-paragraph\">On November 10, <a href=\"https://www.fastcompany.com/section/anthropic\">Anthropic</a> CEO Dario Amodei <a href=\"https://www.businessinsider.com/dario-amodei-anthropic-cancer-cure-ipo-roadshow-backlash-doctors-2026-11\">said</a> that cancer, Alzheimer’s, heart disease, an",
+        "published": "2026-12-28T18:59:54"
+      },
+      {
+        "source": "Wired",
+        "topic": "Innovation",
+        "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+        "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+        "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+        "published": "Mon, 28 Dec 2026 20:11:43 +0000"
+      },
+      {
+        "source": "Wired",
+        "topic": "Innovation",
+        "title": "Everything We Know About the US Attack on Cuba",
+        "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+        "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+        "published": "Mon, 28 Dec 2026 16:53:15 +0000"
+      },
+      {
+        "source": "Wired",
+        "topic": "Innovation",
+        "title": "The 6 Best Laptops for Battery Life",
+        "url": "https://www.wired.com/story/best-laptops-for-battery-life/",
+        "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
+        "published": "Mon, 28 Dec 2026 12:00:00 +0000"
+      },
+      {
+        "source": "Wired",
+        "topic": "Innovation",
+        "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+        "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+        "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+        "published": "Mon, 28 Dec 2026 12:00:00 +0000"
+      },
+      {
+        "source": "Wired",
+        "topic": "Innovation",
+        "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+        "url": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
+        "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
+        "published": "Mon, 28 Dec 2026 11:30:00 +0000"
+      }
+    ],
+    "Ecology": [
+      {
+        "source": "CleanTechnica",
+        "topic": "Ecology",
+        "title": "BAAJA Explained By A Solar Industry Insider We’ve Never Heard Of Before",
+        "url": "https://cleantechnica.com/2026/12/28/baaja-ders-distributed-energy-resources-solar-storage/",
+        "summary": "<p>Stakeholders in the rooftop solar field are among those anticipating a good outcome from the new BAAJA federal permitting reform law.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12/28/baaja-ders-distributed-energy-resources-solar-storage/\">BAAJA Explained By A Solar Industry Insider W",
+        "published": "Mon, 28 Dec 2026 20:45:23 +0000"
+      },
+      {
+        "source": "CleanTechnica",
+        "topic": "Ecology",
+        "title": "Hope Springs Eternal For Tesla Rival Lucid Motors",
+        "url": "https://cleantechnica.com/2026/12/28/lucid-motors-affordable-evs-cosmos-earth-us-market/",
+        "summary": "<p>Lucid Motors is banking on its new Atlas family of 800V+ electric drive units to help drive down the cost of its forthcoming Cosmos and Earth EVs.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12/28/lucid-motors-affordable-evs-cosmos-earth-us-market/\">Hope Springs Eternal For Tesla Riva",
+        "published": "Mon, 28 Dec 2026 15:07:05 +0000"
+      },
+      {
+        "source": "CleanTechnica",
+        "topic": "Ecology",
+        "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
+        "url": "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance/",
+        "summary": "<p>New England’s 19-day cold spell shows why grid reliability depends on energy inventories, replenishment and dependable reserves alongside fast flexibility.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance/\">New England&#8217;s 19-D",
+        "published": "Mon, 28 Dec 2026 14:46:24 +0000"
+      },
+      {
+        "source": "CleanTechnica",
+        "topic": "Ecology",
+        "title": "The Shift To Electric Transportation Is Opening New Career Paths Around The World",
+        "url": "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world/",
+        "summary": "<p>From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing, and worker training. A low-carbon future isn’t just an ideal: It’s a necessity. Companies and industries must reduce emissions to ensur",
+        "published": "Mon, 28 Dec 2026 04:02:38 +0000"
+      },
+      {
+        "source": "CleanTechnica",
+        "topic": "Ecology",
+        "title": "More Reasons to Buy (& Not Buy) Rivian Stock",
+        "url": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock/",
+        "summary": "<p>This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian&#8217;s new Point to Point software package, and whether Rivian is approaching autonomy better than Tesla (a pretty new but hot debate), I asked whether now is   ... [",
+        "published": "Mon, 28 Dec 2026 03:58:12 +0000"
+      },
+      {
+        "source": "Electrek",
+        "topic": "Ecology",
+        "title": "Chevy’s bigger electric SUV could be running out of time",
+        "url": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Chevy-next-gen-Blazer-EV-1.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">The <a href=\"https://electrek.co/guides/chevy-blazer-ev/\">Chevy Blazer EV</a> has plenty going for it,",
+        "published": "Mon, 28 Dec 2026 20:22:21 +0000"
+      },
+      {
+        "source": "Electrek",
+        "topic": "Ecology",
+        "title": "Ireland just broke its wind power record – but there’s a catch",
+        "url": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Statkraft-Ireland.jpg?quality=82&#038;strip=all&#038;w=1200\" /></div><p class=\"wp-block-paragraph\">Ireland’s wind farms generated more power than ever before on December 18, breaking a record that was 10 months ",
+        "published": "Mon, 28 Dec 2026 20:20:12 +0000"
+      },
+      {
+        "source": "Electrek",
+        "topic": "Ecology",
+        "title": "The UK’s largest offshore wind turbines just came online",
+        "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Inch-Cape-first-turbine-installed_3Dec2026-2048x1151-1.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\" id=\"h-\">The UK’s largest and most powerful offshore wind turbines are now s",
+        "published": "Mon, 28 Dec 2026 19:33:41 +0000"
+      },
+      {
+        "source": "Electrek",
+        "topic": "Ecology",
+        "title": "Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more",
+        "url": "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Anker-SOLIX-eufy-Worx-GDs-FI.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Anker is the headliner of today’s Green Deals, with the brand’s SOLIX Christmas Sales on <a href=\"htt",
+        "published": "Mon, 28 Dec 2026 19:00:00 +0000"
+      },
+      {
+        "source": "Electrek",
+        "topic": "Ecology",
+        "title": "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less",
+        "url": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
+        "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-IONIQ-9-price-2027.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">Hyundai isn’t asking shoppers to pay more for its flagship electric SUV in 2027. In fact, the rang-top",
+        "published": "Mon, 28 Dec 2026 18:42:05 +0000"
+      }
+    ],
+    "Investor": [
+      {
+        "source": "Seeking Alpha",
+        "topic": "Investor",
+        "title": "Tesla In 2027: Little Reason For Excitement After A Rocky 2026",
+        "url": "https://seekingalpha.com/article/4980677-tesla-in-2027-little-reason-for-excitement-after-a-rocky-2026?source=feed_all_articles",
+        "summary": "",
+        "published": "Mon, 28 Dec 2026 16:22:49 -0500"
+      },
+      {
+        "source": "Seeking Alpha",
+        "topic": "Investor",
+        "title": "Nvidia: Governance Issues And Political Scrutiny Create A Turbulent '27 (Downgrade)",
+        "url": "https://seekingalpha.com/article/4980676-nvidia-governance-issues-and-political-scrutiny-create-a-turbulent-27-downgrade?source=feed_all_articles",
+        "summary": "",
+        "published": "Mon, 28 Dec 2026 16:22:12 -0500"
+      },
+      {
+        "source": "Seeking Alpha",
+        "topic": "Investor",
+        "title": "Why I Think Financials Can Outperform In 2027",
+        "url": "https://seekingalpha.com/article/4980675-why-i-think-financials-can-outperform-in-2027?source=feed_all_articles",
+        "summary": "",
+        "published": "Mon, 28 Dec 2026 16:20:05 -0500"
+      },
+      {
+        "source": "Seeking Alpha",
+        "topic": "Investor",
+        "title": "Oracle: One Notch Above Junk With 2-3 Years Of Negative FCFs Ahead",
+        "url": "https://seekingalpha.com/article/4980674-oracle-one-notch-above-junk-with-2-3-years-of-negative-fcfs-ahead?source=feed_all_articles",
+        "summary": "",
+        "published": "Mon, 28 Dec 2026 16:06:25 -0500"
+      },
+      {
+        "source": "Seeking Alpha",
+        "topic": "Investor",
+        "title": "MiMedx: Why The Sanara MedTech Merger Leaves Little Margin Of Safety",
+        "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety?source=feed_all_articles",
+        "summary": "",
+        "published": "Mon, 28 Dec 2026 16:01:39 -0500"
+      },
+      {
+        "source": "Bloomberg Markets",
+        "topic": "Investor",
+        "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+        "summary": "Flaring geopolitical hostilities jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies sending stocks, emerging assets and cryptocurrencies lower while lifting the dollar.",
+        "published": "Sun, 27 Dec 2026 22:04:48 GMT"
+      },
+      {
+        "source": "Bloomberg Markets",
+        "topic": "Investor",
+        "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+        "summary": "US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.",
+        "published": "Mon, 28 Dec 2026 09:37:00 GMT"
+      },
+      {
+        "source": "Bloomberg Markets",
+        "topic": "Investor",
+        "title": "World is in a transitional moment: NASDAQ’s Friedman",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
+        "summary": "As she marks ten years leading the NASDAQ, CEO Adena Friedman discusses the acquisitions and strategies that have grown the trading venue. She talks with Bloomberg’s Dani Burger about how she has led NASDAQ through change, her plans to navigate AI, and her thoughts on the years to come. (Source: Blo",
+        "published": "Mon, 28 Dec 2026 20:39:35 GMT"
+      },
+      {
+        "source": "Bloomberg Markets",
+        "topic": "Investor",
+        "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
+        "summary": "Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing his incoming finance minister.",
+        "published": "Mon, 28 Dec 2026 20:21:17 GMT"
+      },
+      {
+        "source": "Bloomberg Markets",
+        "topic": "Investor",
+        "title": "Latest Oil Market News and Analysis for Dec. 28",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+        "summary": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that included a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East.",
+        "published": "Sun, 27 Dec 2026 23:05:58 GMT"
+      }
+    ]
+  },
+  "all_posts": [
+    {
+      "source": "HubSpot Marketing",
+      "topic": "Marketing",
+      "title": "How to build AI agents without coding",
+      "url": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding",
+      "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/build-ai-agents-without-coding\" title=\"\"> <img alt=\"Build AI agents without coding featured image with AI robot graphic\" class=\"hs-featured-image\" src=\"https://blog.hubspot.com/hubfs/",
+      "published": "Mon, 28 Dec 2026 14:10:02 GMT"
+    },
+    {
+      "source": "HubSpot Marketing",
+      "topic": "Marketing",
+      "title": "7 email automation workflows to set up in HubSpot",
+      "url": "https://blog.hubspot.com/marketing/email-automation-workflows",
+      "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/email-automation-workflows\" title=\"\"> <img alt=\"email marketing automation\" class=\"hs-featured-image\" src=\"https://blog.hubspot.com/hubfs/blogbot/email-marketing-automation-featured-3",
+      "published": "Mon, 28 Dec 2026 13:50:01 GMT"
+    },
+    {
+      "source": "HubSpot Marketing",
+      "topic": "Marketing",
+      "title": "How campaign management improves marketing ROI",
+      "url": "https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi",
+      "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/campaign-management-improve-marketing-roi\" title=\"\"> <img alt=\"campaign management\" class=\"hs-featured-image\" src=\"https://blog.hubspot.com/hubfs/blogbot/campaign-management-improve-m",
+      "published": "Thu, 24 Dec 2026 01:35:02 GMT"
+    },
+    {
+      "source": "HubSpot Marketing",
+      "topic": "Marketing",
+      "title": "Streamline marketing operations workflows in HubSpot",
+      "url": "https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows",
+      "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/streamline-marketing-operations-workflows\" title=\"\"> <img alt=\"Illustration of three marketing team members collaborating around a pie chart dashboard\" class=\"hs-featured-image\" src=\"",
+      "published": "Thu, 24 Dec 2026 01:15:01 GMT"
+    },
+    {
+      "source": "HubSpot Marketing",
+      "topic": "Marketing",
+      "title": "AI agents for CRM: What they do and how to use them",
+      "url": "https://blog.hubspot.com/marketing/ai-agents-for-crm",
+      "summary": "<div class=\"hs-featured-image-wrapper\"> \n <a class=\"hs-featured-image-link\" href=\"https://blog.hubspot.com/marketing/ai-agents-for-crm\" title=\"\"> <img alt=\"Illustrated dashboard showing AI agents for CRM with contact profile, documents, charts, and messaging elements\" class=\"hs-featured-image\" src=\"",
+      "published": "Tue, 22 Dec 2026 13:30:01 GMT"
+    },
+    {
+      "source": "Neil Patel",
+      "topic": "Marketing",
+      "title": "Manual Placements Removed for Sales and Leads: What This Means for Meta Ads",
+      "url": "https://neilpatel.com/blog/manual-placements-removed/",
+      "summary": "Key Takeaways What Happens to Your Meta Ad Placements When Manual Selection Goes Away? If you’ve used the ad set to decide where your ads run, that control is moving. Meta is removing ad set-level manual placement selection for campaigns using the Sales, Leads, and App promotion objectives, while Aw",
+      "published": "Fri, 25 Dec 2026 20:00:00 +0000"
+    },
+    {
+      "source": "Neil Patel",
+      "topic": "Marketing",
+      "title": "Reddit Goes Logged-In Only: What This Means for Marketers",
+      "url": "https://neilpatel.com/blog/reddit-logged-in-only/",
+      "summary": "Key Takeaways Is Reddit About to Hand Your First-Party Content an Opening? What happens to the “real opinions” searches when the biggest source of them goes behind a login? That’s the question Reddit just raised. Co-founder and chief executive officer (CEO) Steve Huffman told shareholders the platfo",
+      "published": "Wed, 23 Dec 2026 20:00:00 +0000"
+    },
+    {
+      "source": "Neil Patel",
+      "topic": "Marketing",
+      "title": "What to Learn from ChatGPT’s Attribution Wakeup Call",
+      "url": "https://neilpatel.com/blog/chatgpt-ai-attribution-error/",
+      "summary": "Key Takeaways Is Your AI Attribution Measuring Performance or Measuring a Bug? Can you trust the AI referral numbers in your dashboard? That question got sharper when ChatGPT briefly stopped adding UTM tracking parameters to its outbound links, the small tags that tell analytics tools where a visito",
+      "published": "Mon, 21 Dec 2026 20:00:00 +0000"
+    },
+    {
+      "source": "Neil Patel",
+      "topic": "Marketing",
+      "title": "How to Find Old Tweets in 2027",
+      "url": "https://neilpatel.com/blog/old-tweets/",
+      "summary": "Key Takeaways X (formerly Twitter) is a powerful tool for businesses and individuals alike. It’s a platform to share news, connect with customers, and communicate ideas. If you’re like me and have been active on the platform for years, you may wonder from time to time: how can I find old tweets? May",
+      "published": "Fri, 18 Dec 2026 20:00:00 +0000"
+    },
+    {
+      "source": "Neil Patel",
+      "topic": "Marketing",
+      "title": "How to Perform a Reverse Video Search in the AI Search Era",
+      "url": "https://neilpatel.com/blog/reverse-video-search/",
+      "summary": "Key Takeaways Are you unsure about the source of a video? Or perhaps you’re looking for similar niche content? Then I’ve got the perfect technique for you. It’s called “reverse video search,” where you search by video to see where it originated from.&#160;Once you know&#160;how to reverse search a v",
+      "published": "Wed, 16 Dec 2026 20:00:00 +0000"
+    },
+    {
+      "source": "Smashing Magazine",
+      "topic": "Design",
+      "title": "Designing AI Recommendations Users Can Own",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and r",
+      "published": "Tue, 22 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "source": "Smashing Magazine",
+      "topic": "Design",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "Smashing Magazine",
+      "topic": "Design",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.",
+      "published": "Tue, 15 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "source": "Smashing Magazine",
+      "topic": "Design",
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and acc",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "source": "Smashing Magazine",
+      "topic": "Design",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. <a href=\"https://www.smashingmagazine.com/printed-books/maturing-design-systems/\">Pre-order the print edition</a> ",
+      "published": "Wed, 09 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "source": "Creative Bloq",
+      "topic": "Design",
+      "title": "The ideal budget 3D printer for beginners has $70 off in the Elegoo New Year sale",
+      "url": "https://www.creativebloq.com/deals/the-ideal-budget-3d-printer-for-beginners-has-usd70-off-in-the-elegoo-new-year-sale",
+      "summary": "The Centauri Carbon 2 Combo is now just $379.",
+      "published": "Mon, 28 Dec 2026 16:22:30 +0000"
+    },
+    {
+      "source": "Creative Bloq",
+      "topic": "Design",
+      "title": "The best logo of 2026 shows the enduring power of minimalist design",
+      "url": "https://www.creativebloq.com/news/the-best-logo-of-2026-shows-the-enduring-power-of-minimalist-design",
+      "summary": "The clever repurposing of an old symbol got utilitarian design down to a tee.",
+      "published": "Mon, 28 Dec 2026 15:28:33 +0000"
+    },
+    {
+      "source": "Creative Bloq",
+      "topic": "Design",
+      "title": "The big CG and animation trends that will shape 2027, according to Autodesk",
+      "url": "https://www.creativebloq.com/features/the-big-cg-and-animation-trends-that-will-shape-2027-according-to-autodesk",
+      "summary": "From AI taking over production workflows to indie filmmakers challenging Hollywood, Autodesk's Matt Sivertson shares his predictions for the year ahead.",
+      "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "source": "Creative Bloq",
+      "topic": "Design",
+      "title": "Got a new drawing tablet? These 9 accessories will make it even better to use",
+      "url": "https://www.creativebloq.com/deals/got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-to-use",
+      "summary": "Shortcut remotes, paper-feel nibs, stands and more for Wacom, Huion and XPPen tablets.",
+      "published": "Mon, 28 Dec 2026 08:39:40 +0000"
+    },
+    {
+      "source": "Creative Bloq",
+      "topic": "Design",
+      "title": "The best animated films of 2026, from Pixar's Hoppers to Laika's Wildwood",
+      "url": "https://www.creativebloq.com/news/the-best-animated-films-of-2026-from-pixars-hoppers-to-laikas-wildwood",
+      "summary": "Do you agree with our selection?",
+      "published": "Sun, 27 Dec 2026 17:22:27 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "topic": "Tech",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "published": "Mon, 28 Dec 2026 21:24:37 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "topic": "Tech",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "published": "Mon, 28 Dec 2026 20:33:01 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "topic": "Tech",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "published": "Mon, 28 Dec 2026 19:41:10 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "topic": "Tech",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "published": "Mon, 28 Dec 2026 19:08:14 +0000"
+    },
+    {
+      "source": "TechCrunch",
+      "topic": "Tech",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published": "Mon, 28 Dec 2026 16:00:00 +0000"
+    },
+    {
+      "source": "The Verge",
+      "topic": "Tech",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best pri",
+      "published": "2026-12-28T12:16:06-05:00"
+    },
+    {
+      "source": "The Verge",
+      "topic": "Tech",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it inv",
+      "published": "2026-12-28T10:46:39-05:00"
+    },
+    {
+      "source": "The Verge",
+      "topic": "Tech",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+      "published": "2026-12-28T10:13:10-05:00"
+    },
+    {
+      "source": "The Verge",
+      "topic": "Tech",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with A",
+      "published": "2026-12-28T09:00:00-05:00"
+    },
+    {
+      "source": "The Verge",
+      "topic": "Tech",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+      "published": "2026-12-28T08:00:00-05:00"
+    },
+    {
+      "source": "The Brick Fan",
+      "topic": "Lego",
+      "title": "LEGO Speed Champions F1 Collector’s Pack (66839) Revealed – Pre-order Today",
+      "url": "https://www.thebrickfan.com/lego-speed-champions-f1-collectors-pack-66839-revealed-pre-order-today/",
+      "summary": "<p><center><a href=\"https://link.amazon/B0bQoWfbd\" target=\"_blank\"><img src=\"https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81xCbrHAu5L._AC_SL1500_.jpg\" width=\"600/\" /></a></center></p>\n<p>Last month, LEGO revealed the new <a href=\"https://www.thebrickfan.com/lego",
+      "published": "Sun, 27 Dec 2026 15:00:56 +0000"
+    },
+    {
+      "source": "The Brick Fan",
+      "topic": "Lego",
+      "title": "LEGO Creator Parakeets on Floral Branch (50038) GWP Officially Announced",
+      "url": "https://www.thebrickfan.com/lego-creator-parakeets-on-floral-branch-50038-gwp-officially-announced/",
+      "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3A%2F%2Fwww.lego.com%2Fen-us\" target=\"new\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Creator-Parakeets-on-Floral-Branch-50038.jpg\" width=\"600/\" /></a></center></p>\n<p>",
+      "published": "Sun, 27 Dec 2026 01:32:23 +0000"
+    },
+    {
+      "source": "The Brick Fan",
+      "topic": "Lego",
+      "title": "LEGO Icons Ticket Booth (50029) GWP Officially Announced",
+      "url": "https://www.thebrickfan.com/lego-icons-ticket-booth-50029-gwp-officially-announced/",
+      "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3a%2f%2fwww.lego.com%2fen-us%2fproduct%2fclock-tower-11391\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2026/12/LEGO-Icons-Ticket-Booth-50029.jpg\" width=\"600/\" /></a>",
+      "published": "Sun, 27 Dec 2026 01:22:01 +0000"
+    },
+    {
+      "source": "The Brick Fan",
+      "topic": "Lego",
+      "title": "LEGO Ideas December 26 Update",
+      "url": "https://www.thebrickfan.com/lego-ideas-december-26-update/",
+      "summary": "<p><center><img src=\"https://ideascdn.lego.com/media/generate/lego_ci/16b166c8-0187-416d-bcd7-826e5d9b9673/original:0:0/webp\" width=\"600/\" /></center></p>\n<p>It was a rather okay week for the <a href=\"https://beta.ideas.lego.com/product-ideas?milestones=achieved_support\" rel=\"noopener\" target=\"_blan",
+      "published": "Sat, 26 Dec 2026 15:28:54 +0000"
+    },
+    {
+      "source": "The Brick Fan",
+      "topic": "Lego",
+      "title": "LEGO Creator Celebration Series: Gingerbread Train Ornament (40777) GWP Returns + 2x Insiders Points on Select Sets",
+      "url": "https://www.thebrickfan.com/lego-creator-celebration-series-gingerbread-train-ornament-40777-gwp-returns-2x-insiders-points-on-select-sets/",
+      "summary": "<p><center><a href=\"https://click.linksynergy.com/deeplink?id=LNtsWdwRzsQ&#038;mid=13923&#038;murl=https%3A%2F%2Fwww.lego.com%2Fen-us\" target=\"_blank\"><img src=\"https://www.thebrickfan.com/wp-content/uploads/2025/12/LEGO-Creator-Celebration-Series-4-Gingerbread-Train-Ornament-40777.jpg\" width=\"600/\"",
+      "published": "Sat, 26 Dec 2026 05:31:09 +0000"
+    },
+    {
+      "source": "Brickset",
+      "topic": "Lego",
+      "title": "Which 2026 sets did we buy the most of?",
+      "url": "https://brickset.com/article/137458",
+      "summary": "<img alt=\"Which 2026 sets did we buy the most of?\" src=\"https://images.brickset.com/news/thumbs/large/137458_composite.png\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Our annual <a href=\"https://brickset.com/article/137483/brickset-awards-2026-nominations\">Brickset Awards</a> have just kicked ",
+      "published": "Mon, 28 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "source": "Brickset",
+      "topic": "Lego",
+      "title": "Customising your Brickset experience",
+      "url": "https://brickset.com/article/137507",
+      "summary": "<img alt=\"Customising your Brickset experience\" src=\"https://brickset.com/assets/images/logo/logo.png\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>I've just added a couple of new customisation features to the site, and rearranged others, so I thought it would be a good idea to explain what's av",
+      "published": "Mon, 28 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "source": "Brickset",
+      "topic": "Lego",
+      "title": "Random set of the day: Off-Road",
+      "url": "https://brickset.com/article/137502",
+      "summary": "<img alt=\"Random set of the day: Off-Road\" src=\"https://images.brickset.com/sets/small/30283-1.jpg\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Today's random set is <a href=\"https://brickset.com/sets/30283-1\">30283</a> Off-Road, released during 2015. It's one of <a href=\"https://brickset.com/s",
+      "published": "Mon, 28 Dec 2026 03:01:04 GMT"
+    },
+    {
+      "source": "Brickset",
+      "topic": "Lego",
+      "title": "Random figure of the day: njo0838",
+      "url": "https://brickset.com/article/137501",
+      "summary": "<img alt=\"Random figure of the day: njo0838\" src=\"https://img.bricklink.com/ItemImage/MN/0/njo0838.png\" style=\"float: left; margin: 0 10px 10px 0;\" /><p>Today's random figure is <a href=\"https://brickset.com/minifigs/njo0838\">njo0838</a> <em>Dojo Kid</em>, a <a href=\"https://brickset.com/minifigs/ca",
+      "published": "Mon, 28 Dec 2026 02:01:10 GMT"
+    },
+    {
+      "source": "Brickset",
+      "topic": "Lego",
+      "title": "Recent reviews",
+      "url": "https://brickset.com/article/137498",
+      "summary": "<p>These are the reviews that we've published recently:</p><table class=\"reviewlist\"><tr><td class=\"col1\"><img src=\"https://images.brickset.com/sets/small/72052-1.jpg\" /></td><td><h3><a href=\"https://brickset.com/article/137477\">72052 Mario's Pipe Jump</a></h3>An affordable entry into the new world ",
+      "published": "Sun, 27 Dec 2026 23:01:03 GMT"
+    },
+    {
+      "source": "Brothers Brick",
+      "topic": "Lego",
+      "title": "TBB Advent Calendar 2026 rundown with Brickbot_Studio – Day 24",
+      "url": "https://www.brothers-brick.com/2026/12/24/tbb-advent-calendar-2026-rundown-with-brickbot_studio-day-24/",
+      "summary": "<p>Hey folks, Brickbot_Studio back again, and it&#8217;s that time of year! Trees are being decorated, wine is being mulled, and we&#8217;re continuing our daily reviews of the 2026 LEGO Advent Calendars, with five calendars to crack open and 24 days of surprises to explore. As in previous years, we",
+      "published": "Thu, 24 Dec 2026 14:00:02 +0000"
+    },
+    {
+      "source": "Brothers Brick",
+      "topic": "Lego",
+      "title": "TBB Advent Calendar 2026 rundown with Brickbot_Studio – Day 23",
+      "url": "https://www.brothers-brick.com/2026/12/23/tbb-advent-calendar-2026-rundown-with-brickbot_studio-day-23/",
+      "summary": "<p>Hey folks, Brickbot_Studio back again, and it&#8217;s that time of year! Trees are being decorated, wine is being mulled, and we&#8217;re continuing our daily reviews of the 2026 LEGO Advent Calendars, with five calendars to crack open and 24 days of surprises to explore. As in previous years, we",
+      "published": "Wed, 23 Dec 2026 14:00:14 +0000"
+    },
+    {
+      "source": "Brothers Brick",
+      "topic": "Lego",
+      "title": "Overcoming builders’ block with fin-tastic results",
+      "url": "https://www.brothers-brick.com/2026/12/22/overcoming-builders-block-with-fin-tastic-results/",
+      "summary": "<p>It&#8217;s been a couple of months since we&#8217;ve heard from LEGO constraction phenom Nathan Don, AKA Woomy World. In all honesty, we were expecting that he had already turned in for the festive period &#8211; and it sounds like he thought the same too! But he had one more creation in store fo",
+      "published": "Wed, 23 Dec 2026 00:00:02 +0000"
+    },
+    {
+      "source": "Brothers Brick",
+      "topic": "Lego",
+      "title": "TBB Advent Calendar 2026 rundown with Brickbot_Studio – Day 22",
+      "url": "https://www.brothers-brick.com/2026/12/22/tbb-advent-calendar-2026-rundown-with-brickbot_studio-day-22/",
+      "summary": "<p>Hey folks, Brickbot_Studio back again, and it&#8217;s that time of year! Trees are being decorated, wine is being mulled, and we&#8217;re continuing our daily reviews of the 2026 LEGO Advent Calendars, with five calendars to crack open and 24 days of surprises to explore. As in previous years, we",
+      "published": "Tue, 22 Dec 2026 14:00:00 +0000"
+    },
+    {
+      "source": "Brothers Brick",
+      "topic": "Lego",
+      "title": "There’s something shady about this painting",
+      "url": "https://www.brothers-brick.com/2026/12/21/theres-something-shady-about-this-painting/",
+      "summary": "<p>It&#8217;s not often that a LEGO creation can blur the lines between artwork and build, but if you squint your eyes for a blurry picture you may have a hard time determining whether or not this piece is built out of bricks or streaks on a canvas. Brique Logique delivers an absolutely stunning dis",
+      "published": "Tue, 22 Dec 2026 00:00:12 +0000"
+    },
+    {
+      "source": "MIT Technology Review",
+      "topic": "Innovation",
+      "title": "This invisible light could make indoor air safer",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
+      "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "source": "MIT Technology Review",
+      "topic": "Innovation",
+      "title": "What’s next in space for 2027",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
+      "published": "Mon, 28 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "source": "MIT Technology Review",
+      "topic": "Innovation",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching ",
+      "published": "Fri, 25 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "source": "MIT Technology Review",
+      "topic": "Innovation",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
+      "published": "Thu, 24 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "source": "MIT Technology Review",
+      "topic": "Innovation",
+      "title": "The problem with crop-based jet fuel",
+      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
+      "published": "Wed, 23 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "source": "Fast Company",
+      "topic": "Innovation",
+      "title": "Why schools need to rethink their approach to fighting addiction",
+      "url": "https://www.fastcompany.com/91664174/why-schools-need-to-rethink-their-approach-to-fighting-addiction",
+      "summary": "<p class=\"wp-block-paragraph\">Educators are navigating an even more complex environment than ever before: students faced with a new landscape of addiction ranging from social media to cannabis and nicotine. The return to school after the New Year is a natural moment for students and educators to res",
+      "published": "2026-12-28T20:00:00"
+    },
+    {
+      "source": "Fast Company",
+      "topic": "Innovation",
+      "title": "Over 73? Missing this December 31 deadline could trigger a 25% IRS penalty",
+      "url": "https://www.fastcompany.com/91664077/over-73-missing-this-december-31-deadline-could-trigger-a-25-irs-penalty",
+      "summary": "<p class=\"wp-block-paragraph\">The stretch between Christmas and New Year’s is famously sleepy, but you might have a few tasks left to check off before popping the champagne this year.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Most people would probably prefer to put off worrying about tax season for at l",
+      "published": "2026-12-28T19:45:00"
+    },
+    {
+      "source": "Fast Company",
+      "topic": "Innovation",
+      "title": "Stocks fall after U.S. strikes on Cuba and chipmakers pull back",
+      "url": "https://www.fastcompany.com/91664135/stocks-markets-ai-trump-oil",
+      "summary": "<p class=\"wp-block-paragraph\">Stocks on Wall Street lost ground Monday amid a decline in shares of chipmakers and a pullback in travel-related companies following <a href=\"https://www.fastcompany.com/91664126/us-cuba-attack-trump-what-to-know\">U.S. strikes on Cuba’s drone and missile program</a>.</p",
+      "published": "2026-12-28T19:24:02"
+    },
+    {
+      "source": "Fast Company",
+      "topic": "Innovation",
+      "title": "Your phone could soon be asking how old you are. Here’s why",
+      "url": "https://www.fastcompany.com/91663741/your-phone-could-soon-be-asking-how-old-you-are-heres-why",
+      "summary": "<p class=\"wp-block-paragraph\">New safety rules designed to protect kids on the internet are just around the corner.</p>\n\n\n\n<p class=\"wp-block-paragraph\">California passed a new online age verification law for minors last year in a unanimous vote, and the new rules are set to go into effect on Januar",
+      "published": "2026-12-28T19:00:00"
+    },
+    {
+      "source": "Fast Company",
+      "topic": "Innovation",
+      "title": "AI will not cure cancer by 2036. The reasons should change how you run your company",
+      "url": "https://www.fastcompany.com/91662396/ai-will-not-cure-cancer-by-2036-business",
+      "summary": "<p class=\"wp-block-paragraph\">On November 10, <a href=\"https://www.fastcompany.com/section/anthropic\">Anthropic</a> CEO Dario Amodei <a href=\"https://www.businessinsider.com/dario-amodei-anthropic-cancer-cure-ipo-roadshow-backlash-doctors-2026-11\">said</a> that cancer, Alzheimer’s, heart disease, an",
+      "published": "2026-12-28T18:59:54"
+    },
+    {
+      "source": "Wired",
+      "topic": "Innovation",
+      "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+      "summary": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+      "published": "Mon, 28 Dec 2026 20:11:43 +0000"
+    },
+    {
+      "source": "Wired",
+      "topic": "Innovation",
+      "title": "Everything We Know About the US Attack on Cuba",
+      "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+      "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+      "published": "Mon, 28 Dec 2026 16:53:15 +0000"
+    },
+    {
+      "source": "Wired",
+      "topic": "Innovation",
+      "title": "The 6 Best Laptops for Battery Life",
+      "url": "https://www.wired.com/story/best-laptops-for-battery-life/",
+      "summary": "Laptop battery life has improved significantly over the past few years, thanks in part to more efficient chips. These are among the longest-lasting options",
+      "published": "Mon, 28 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "source": "Wired",
+      "topic": "Innovation",
+      "title": "How to Know Your Devices’ Cameras and Microphones Aren’t Spying on You",
+      "url": "https://www.wired.com/story/how-to-know-your-devices-cameras-and-microphones-arent-spying-on-you/",
+      "summary": "Do you always feel like somebody’s watching you? You’re not alone. Here’s how to take precautions to know for sure that you aren’t being surveilled.",
+      "published": "Mon, 28 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "source": "Wired",
+      "topic": "Innovation",
+      "title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+      "url": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
+      "summary": "Bigger than the Fives II bookshelf speakers and smaller than the Nines II floor speakers, this set from Klipsch comes in a happy-medium size and packs winning surround sound.",
+      "published": "Mon, 28 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "source": "CleanTechnica",
+      "topic": "Ecology",
+      "title": "BAAJA Explained By A Solar Industry Insider We’ve Never Heard Of Before",
+      "url": "https://cleantechnica.com/2026/12/28/baaja-ders-distributed-energy-resources-solar-storage/",
+      "summary": "<p>Stakeholders in the rooftop solar field are among those anticipating a good outcome from the new BAAJA federal permitting reform law.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12/28/baaja-ders-distributed-energy-resources-solar-storage/\">BAAJA Explained By A Solar Industry Insider W",
+      "published": "Mon, 28 Dec 2026 20:45:23 +0000"
+    },
+    {
+      "source": "CleanTechnica",
+      "topic": "Ecology",
+      "title": "Hope Springs Eternal For Tesla Rival Lucid Motors",
+      "url": "https://cleantechnica.com/2026/12/28/lucid-motors-affordable-evs-cosmos-earth-us-market/",
+      "summary": "<p>Lucid Motors is banking on its new Atlas family of 800V+ electric drive units to help drive down the cost of its forthcoming Cosmos and Earth EVs.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12/28/lucid-motors-affordable-evs-cosmos-earth-us-market/\">Hope Springs Eternal For Tesla Riva",
+      "published": "Mon, 28 Dec 2026 15:07:05 +0000"
+    },
+    {
+      "source": "CleanTechnica",
+      "topic": "Ecology",
+      "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
+      "url": "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance/",
+      "summary": "<p>New England’s 19-day cold spell shows why grid reliability depends on energy inventories, replenishment and dependable reserves alongside fast flexibility.</p>\n<p>The post <a href=\"https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance/\">New England&#8217;s 19-D",
+      "published": "Mon, 28 Dec 2026 14:46:24 +0000"
+    },
+    {
+      "source": "CleanTechnica",
+      "topic": "Ecology",
+      "title": "The Shift To Electric Transportation Is Opening New Career Paths Around The World",
+      "url": "https://cleantechnica.com/2026/12/27/the-shift-to-electric-transportation-is-opening-new-career-paths-around-the-world/",
+      "summary": "<p>From electric motorbikes in Kenya to e-buses in India and auto plants in Michigan, turning the EV shift into green jobs takes the right mix of policy, financing, and worker training. A low-carbon future isn’t just an ideal: It’s a necessity. Companies and industries must reduce emissions to ensur",
+      "published": "Mon, 28 Dec 2026 04:02:38 +0000"
+    },
+    {
+      "source": "CleanTechnica",
+      "topic": "Ecology",
+      "title": "More Reasons to Buy (& Not Buy) Rivian Stock",
+      "url": "https://cleantechnica.com/2026/12/27/more-reasons-to-buy-not-buy-rivian-stock/",
+      "summary": "<p>This short series on whether Rivian stock is a buy, or not, continues. As a quick recap, after writing a few stories about Rivian&#8217;s new Point to Point software package, and whether Rivian is approaching autonomy better than Tesla (a pretty new but hot debate), I asked whether now is   ... [",
+      "published": "Mon, 28 Dec 2026 03:58:12 +0000"
+    },
+    {
+      "source": "Electrek",
+      "topic": "Ecology",
+      "title": "Chevy’s bigger electric SUV could be running out of time",
+      "url": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Chevy-next-gen-Blazer-EV-1.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">The <a href=\"https://electrek.co/guides/chevy-blazer-ev/\">Chevy Blazer EV</a> has plenty going for it,",
+      "published": "Mon, 28 Dec 2026 20:22:21 +0000"
+    },
+    {
+      "source": "Electrek",
+      "topic": "Ecology",
+      "title": "Ireland just broke its wind power record – but there’s a catch",
+      "url": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Statkraft-Ireland.jpg?quality=82&#038;strip=all&#038;w=1200\" /></div><p class=\"wp-block-paragraph\">Ireland’s wind farms generated more power than ever before on December 18, breaking a record that was 10 months ",
+      "published": "Mon, 28 Dec 2026 20:20:12 +0000"
+    },
+    {
+      "source": "Electrek",
+      "topic": "Ecology",
+      "title": "The UK’s largest offshore wind turbines just came online",
+      "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Inch-Cape-first-turbine-installed_3Dec2026-2048x1151-1.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\" id=\"h-\">The UK’s largest and most powerful offshore wind turbines are now s",
+      "published": "Mon, 28 Dec 2026 19:33:41 +0000"
+    },
+    {
+      "source": "Electrek",
+      "topic": "Ecology",
+      "title": "Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more",
+      "url": "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Anker-SOLIX-eufy-Worx-GDs-FI.jpg?quality=82&#038;strip=all&#038;w=1600\" /></div><p class=\"wp-block-paragraph\">Anker is the headliner of today’s Green Deals, with the brand’s SOLIX Christmas Sales on <a href=\"htt",
+      "published": "Mon, 28 Dec 2026 19:00:00 +0000"
+    },
+    {
+      "source": "Electrek",
+      "topic": "Ecology",
+      "title": "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less",
+      "url": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
+      "summary": "<div class=\"feat-image\"><img src=\"https://electrek.co/wp-content/uploads/sites/3/2026/12/Hyundai-IONIQ-9-price-2027.jpeg?quality=82&#038;strip=all&#038;w=1400\" /></div><p class=\"wp-block-paragraph\">Hyundai isn’t asking shoppers to pay more for its flagship electric SUV in 2027. In fact, the rang-top",
+      "published": "Mon, 28 Dec 2026 18:42:05 +0000"
+    },
+    {
+      "source": "Seeking Alpha",
+      "topic": "Investor",
+      "title": "Tesla In 2027: Little Reason For Excitement After A Rocky 2026",
+      "url": "https://seekingalpha.com/article/4980677-tesla-in-2027-little-reason-for-excitement-after-a-rocky-2026?source=feed_all_articles",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 16:22:49 -0500"
+    },
+    {
+      "source": "Seeking Alpha",
+      "topic": "Investor",
+      "title": "Nvidia: Governance Issues And Political Scrutiny Create A Turbulent '27 (Downgrade)",
+      "url": "https://seekingalpha.com/article/4980676-nvidia-governance-issues-and-political-scrutiny-create-a-turbulent-27-downgrade?source=feed_all_articles",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 16:22:12 -0500"
+    },
+    {
+      "source": "Seeking Alpha",
+      "topic": "Investor",
+      "title": "Why I Think Financials Can Outperform In 2027",
+      "url": "https://seekingalpha.com/article/4980675-why-i-think-financials-can-outperform-in-2027?source=feed_all_articles",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 16:20:05 -0500"
+    },
+    {
+      "source": "Seeking Alpha",
+      "topic": "Investor",
+      "title": "Oracle: One Notch Above Junk With 2-3 Years Of Negative FCFs Ahead",
+      "url": "https://seekingalpha.com/article/4980674-oracle-one-notch-above-junk-with-2-3-years-of-negative-fcfs-ahead?source=feed_all_articles",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 16:06:25 -0500"
+    },
+    {
+      "source": "Seeking Alpha",
+      "topic": "Investor",
+      "title": "MiMedx: Why The Sanara MedTech Merger Leaves Little Margin Of Safety",
+      "url": "https://seekingalpha.com/article/4980673-mimedx-why-the-sanara-medtech-merger-leaves-little-margin-of-safety?source=feed_all_articles",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 16:01:39 -0500"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "topic": "Investor",
+      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "summary": "Flaring geopolitical hostilities jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies sending stocks, emerging assets and cryptocurrencies lower while lifting the dollar.",
+      "published": "Sun, 27 Dec 2026 22:04:48 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "topic": "Investor",
+      "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+      "summary": "US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.",
+      "published": "Mon, 28 Dec 2026 09:37:00 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "topic": "Investor",
+      "title": "World is in a transitional moment: NASDAQ’s Friedman",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
+      "summary": "As she marks ten years leading the NASDAQ, CEO Adena Friedman discusses the acquisitions and strategies that have grown the trading venue. She talks with Bloomberg’s Dani Burger about how she has led NASDAQ through change, her plans to navigate AI, and her thoughts on the years to come. (Source: Blo",
+      "published": "Mon, 28 Dec 2026 20:39:35 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "topic": "Investor",
+      "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
+      "summary": "Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing his incoming finance minister.",
+      "published": "Mon, 28 Dec 2026 20:21:17 GMT"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "topic": "Investor",
+      "title": "Latest Oil Market News and Analysis for Dec. 28",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+      "summary": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that included a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East.",
+      "published": "Sun, 27 Dec 2026 23:05:58 GMT"
+    }
+  ]
+}
